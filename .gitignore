@@ -1,0 +1,11 @@
+node_modules/
+legacy_node_modules/
+dist/
+tests/*.compiled.mjs
+scripts/trace-spawn.cjs
+.next/
+out/
+.sites-runtime/
+*.tsbuildinfo
+.env*
+!.env.example

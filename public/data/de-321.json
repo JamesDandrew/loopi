@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": 1,
+  "id": "nlkt-321",
+  "title": "321",
+  "updatedAt": "2026-11-22T05:00:00.000Z",
+  "subjects": [
+    {
+      "id": "nguyen-ly-ke-toan",
+      "title": "Nguyên lý kế toán",
+      "chapters": [
+        {
+          "id": "on-tap-ket-mon-321",
+          "title": "Ôn tập kết môn",
+          "sets": [
+            {
+              "id": "nlkt-321",
+              "title": "321",
+              "timeLimitMinutes": 75,
+              "questions": [
+                {
+                  "id": "nlkt-321-q01",
+                  "number": 1,
+                  "prompt": "Tiền $100 đã nhận tại thời gian dịch vụ đã được thực hiện, đã được ghi nhật ký và chuyển vào tài khoản như một nợ cho Tiền $100 và một có cho Phải thu khách hàng $100. Giả sử bút toán sai không được đảo lại, bút toán sửa sai là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Phải thu khách hàng $100 và Có Tiền $100."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Tiền $100 và Có Doanh thu dịch vụ $100."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Doanh thu dịch vụ $100 và Có Phải thu khách hàng $100."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Phải thu khách hàng $100 và Có Doanh thu dịch vụ $100."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Đúng ra ghi Nợ Tiền 100 / Có Doanh thu dịch vụ 100. Phần Nợ Tiền đã đúng; cần xóa phần Có Phải thu ghi sai bằng Nợ Phải thu 100 và bổ sung Có Doanh thu 100. Không ghi thêm Nợ Tiền vì sẽ tăng tiền hai lần.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q02",
+                  "number": 2,
+                  "prompt": "Phương trình kế toán mở rộng là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài sản = Nợ phải trả + Vốn cổ phần + Lợi nhuận giữ lại + Doanh thu − Chi phí − Cổ tức"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài sản + Nợ phải trả = Vốn cổ phần + Lợi nhuận giữ lại + Cổ tức + Doanh thu + Chi phí"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài sản = Nợ phải trả + Vốn cổ phần + Lợi nhuận giữ lại + Cổ tức + Doanh thu − Chi phí"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài sản = Nợ phải trả − Vốn cổ phần − Lợi nhuận giữ lại − Cổ tức − Doanh thu − Chi phí"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Doanh thu làm tăng vốn chủ sở hữu; chi phí và cổ tức làm giảm vốn chủ sở hữu. Lợi nhuận giữ lại trong công thức này phải hiểu là số đầu kỳ, trước khi cộng doanh thu và trừ chi phí, cổ tức kỳ này, để tránh tính trùng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q03",
+                  "number": 3,
+                  "prompt": "Khi một khoản lỗ thuần đã phát sinh, Xác định kết quả kinh doanh được:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Ghi Có và Cổ tức được ghi Nợ."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Ghi Nợ và Cổ tức được ghi Có."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi Nợ và Lợi nhuận giữ lại được ghi Có."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Ghi Có và Lợi nhuận giữ lại được ghi Nợ."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Lỗ thuần làm tài khoản Xác định kết quả kinh doanh có số dư Nợ. Khóa sổ bằng Nợ Lợi nhuận giữ lại / Có Xác định kết quả kinh doanh. Lợi nhuận giữ lại giảm vì doanh nghiệp bị lỗ; cổ tức không dùng để kết chuyển lỗ.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q04",
+                  "number": 4,
+                  "prompt": "Một công ty đã mua một lô đất, công ty sẽ xây một xưởng sản xuất trên đất trong khoảng 5 năm. Trong 5 năm trước khi xây dựng, đất sẽ bị bỏ hoang. Đất sẽ được báo cáo là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Một tài sản vô hình."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Một khoản đầu tư dài hạn."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí đất đai."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Bất động sản, nhà xưởng và thiết bị."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Theo cách phân loại của bài nhập môn này, đất đang nắm giữ cho mục đích sử dụng trong tương lai xa, chưa dùng vào hoạt động hiện tại, được xếp vào đầu tư dài hạn. Không ghi ngay thành chi phí và đất không phải tài sản vô hình. Cách phân loại này không nên áp dụng máy móc cho mọi chuẩn mực hoặc mọi trường hợp đất dự kiến tự sử dụng. Tham khảo giáo trình OpenStax: https://openstax.org/books/principles-finance/pages/4-4-when-should-a-company-capitalize-or-expense-an-item",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q05",
+                  "number": 5,
+                  "prompt": "Trong giai đoạn giá tăng, giá bình quân sẽ làm:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lợi nhuận thuần bằng với phương pháp giá đích danh."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Lợi nhuận thuần giống như FIFO."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lợi nhuận thuần cao hơn FIFO."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Lợi nhuận thuần thấp hơn FIFO."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Khi đơn giá mua tăng, FIFO đưa các đơn giá cũ thấp vào giá vốn trước. Bình quân thường cho giá vốn cao hơn FIFO, nên lợi nhuận thấp hơn nếu doanh thu và các yếu tố khác như nhau. Đây là so sánh theo giả định thông thường của bài, có hàng bán và tồn kho từ các lô giá khác nhau.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q06",
+                  "number": 6,
+                  "prompt": "Việc mua vật tư trả chậm sẽ dẫn đến:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Ghi Nợ Vật tư và ghi Có Phải thu khách hàng."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Ghi Nợ Vật tư và ghi Có Phải trả người bán."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi Nợ Chi phí vật tư và ghi Có Phải trả người bán."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Ghi Nợ Chi phí vật tư và ghi Có Tiền."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Vật tư mua về chưa sử dụng là tài sản nên ghi Nợ Vật tư. Chưa trả tiền cho nhà cung cấp làm tăng nợ phải trả nên ghi Có Phải trả người bán. Chi phí chỉ được ghi khi vật tư được sử dụng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q07",
+                  "number": 7,
+                  "prompt": "Các tài khoản bán hàng thường có số dư Nợ là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chiết khấu bán hàng."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Hàng bán bị trả lại và giảm giá."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Cả (a) và (b) đều đúng."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Cả (a) và (b) đều sai."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Chiết khấu bán hàng và Hàng bán bị trả lại, giảm giá là các tài khoản điều chỉnh giảm doanh thu. Doanh thu có số dư Có thông thường, còn các khoản giảm trừ có số dư Nợ.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q08",
+                  "number": 8,
+                  "prompt": "3.9 Khấu hao lũy kế là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài khoản vốn chủ sở hữu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài khoản nợ phải trả."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài khoản chi phí."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài khoản điều chỉnh giảm tài sản."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Khấu hao lũy kế tích lũy phần giá trị tài sản đã phân bổ qua các kỳ, có số dư Có để điều chỉnh giảm nguyên giá tài sản. Chi phí khấu hao mới là tài khoản chi phí của từng kỳ.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q09",
+                  "number": 9,
+                  "prompt": "Thứ tự của các tài khoản trong sổ cái là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài sản, doanh thu, chi phí, nợ phải trả, vốn cổ phần phổ thông, cổ tức."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Vốn cổ phần phổ thông, tài sản, doanh thu, chi phí, nợ phải trả, cổ tức."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu, tài sản, chi phí, nợ phải trả, vốn cổ phần phổ thông, cổ tức."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài sản, nợ phải trả, vốn cổ phần phổ thông, cổ tức, doanh thu, chi phí."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Theo thứ tự thông thường trong giáo trình: tài sản → nợ phải trả → các tài khoản vốn chủ sở hữu → cổ tức → doanh thu → chi phí. Đây là cách sắp xếp hệ thống tài khoản, không phải trình tự phát sinh giao dịch.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q10",
+                  "number": 10,
+                  "prompt": "Nguyên tắc ghi nhận doanh thu quy định rằng:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chi phí cần phù hợp với doanh thu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Năm tài chính cần tương ứng với năm dương lịch."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu cần được ghi nhận trong kỳ kế toán mà nghĩa vụ phải thực hiện được hoàn thành."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Có thể chia đời sống kinh tế của một doanh nghiệp thành nhiều kỳ kế toán."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Doanh thu được ghi nhận khi doanh nghiệp hoàn thành nghĩa vụ cung cấp hàng hóa/dịch vụ trong tình huống đề bài, không chờ thu tiền. Phương án A nói về ghi nhận chi phí; D nói về giả định kỳ kế toán.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q11",
+                  "number": 11,
+                  "prompt": "Khoản điều chỉnh đối với doanh thu chưa thực hiện:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Có mối quan hệ giữa tài khoản tài sản và doanh thu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Làm giảm nợ phải trả và tăng doanh thu."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tăng tài sản và tăng doanh thu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Làm giảm doanh thu và giảm tài sản."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Khi thực hiện dịch vụ đã nhận tiền trước: Nợ Doanh thu chưa thực hiện / Có Doanh thu dịch vụ. Nghĩa vụ với khách hàng giảm, doanh thu tăng; tiền đã nhận ở thời điểm trước nên không đổi trong bút toán này.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q12",
+                  "number": 12,
+                  "prompt": "Nội dung nào sau đây không phải là một phần của quá trình ghi chép?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nhập các giao dịch vào nhật ký."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Lập báo cáo kết quả hoạt động."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Phân tích giao dịch."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chuyển sổ các bút toán nhật ký."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Quá trình ghi chép gồm phân tích giao dịch, ghi nhật ký và chuyển sổ cái. Lập báo cáo kết quả hoạt động là bước tổng hợp, cung cấp thông tin sau quá trình ghi chép.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q13",
+                  "number": 13,
+                  "prompt": "Hàng tồn kho cuối kỳ của Atlantis Aquarium bị ghi nhận thấp hơn NT$122,000. Ảnh hưởng của sai sót này đến giá vốn hàng bán và lợi nhuận thuần, tương ứng là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Cao hơn, thấp hơn."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Thấp hơn, cao hơn."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Cùng cao."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Cùng thấp."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Giá vốn = Tồn đầu + Mua trong kỳ − Tồn cuối. Tồn cuối thấp 122.000 làm giá vốn cao 122.000, nên lợi nhuận thấp 122.000 khi giữ các yếu tố khác không đổi (chưa xét tác động thuế).",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q14",
+                  "number": 14,
+                  "prompt": "Tài khoản thường có số dư Nợ là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài sản, nợ phải trả và cổ tức."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài sản, cổ tức và chi phí."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài sản, chi phí và doanh thu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài sản, chi phí và vốn cổ phần phổ thông."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Các tài khoản tài sản thông thường, chi phí và cổ tức tăng ở bên Nợ và thường dư Nợ. Nợ phải trả, vốn cổ phần, doanh thu thường dư Có. Tài khoản điều chỉnh giảm tài sản như khấu hao lũy kế là ngoại lệ.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q15",
+                  "number": 15,
+                  "prompt": "Nếu giá trị tồn kho đầu kỳ là HK$600,000, giá trị hàng mua là HK$3,800,000 và giá trị tồn kho cuối kỳ là HK$500,000, giá vốn hàng bán là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$3,900,000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$3,700,000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$4,200,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$3,300,000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Giá vốn = 600.000 + 3.800.000 − 500.000 = HK$3.900.000. Hàng có sẵn để bán là 4.400.000; trừ phần chưa bán 500.000 để ra giá vốn.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q16",
+                  "number": 16,
+                  "prompt": "Thứ tự đúng của các bước sau đây trong chu trình kế toán là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lập bảng cân đối thử chưa điều chỉnh; ghi nhật ký và chuyển vào tài khoản các bút toán điều chỉnh; ghi nhật ký các giao dịch; chuyển vào sổ cái tài khoản."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Ghi nhật ký các giao dịch; lập bảng cân đối thử chưa điều chỉnh; chuyển vào sổ cái tài khoản; ghi nhật ký và chuyển vào tài khoản các bút toán điều chỉnh."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi nhật ký các giao dịch; chuyển vào sổ cái tài khoản; lập bảng cân đối thử chưa điều chỉnh; ghi nhật ký và chuyển vào tài khoản các bút toán điều chỉnh."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Lập bảng cân đối thử chưa điều chỉnh; ghi nhật ký các giao dịch; chuyển vào sổ cái tài khoản; ghi nhật ký và chuyển vào tài khoản các bút toán điều chỉnh."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Phải ghi nhật ký rồi chuyển vào sổ cái mới có số dư để lập bảng cân đối thử chưa điều chỉnh. Sau đó ghi và chuyển sổ các bút toán điều chỉnh; tiếp theo mới lập bảng cân đối thử sau điều chỉnh và báo cáo.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q17",
+                  "number": 17,
+                  "prompt": "Bảng cân đối thử trình bày Vật tư $1,350 và Chi phí vật tư $0. Nếu vật tư còn tồn kho $600 vào cuối kỳ, thì bút toán điều chỉnh là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Vật tư 600; Có Chi phí vật tư 600"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Vật tư 750; Có Chi phí vật tư 750"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Chi phí vật tư 600; Có Vật tư 600"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Chi phí vật tư 750; Có Vật tư 750"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Vật tư đã dùng = 1.350 − 600 = 750. Ghi Nợ Chi phí vật tư 750 / Có Vật tư 750 để tài sản còn 600 và chi phí phản ánh đúng phần tiêu dùng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q18",
+                  "number": 18,
+                  "prompt": "Lee Athletics ghi nhận hàng tồn kho cuối kỳ vào ngày 31/12 cao hơn là NT$500,000; công ty không sửa sai sót này trong 2019 hoặc 2020. Kết quả là vốn chủ sở hữu của Lee Athletics:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Được xác định thấp hơn vào ngày 31/12/2019, và thấp hơn vào ngày 31/12/2020."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Được xác định cao hơn vào ngày 31/12/2019, và được xác định đúng vào ngày 31/12/2020."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Được xác định cao hơn vào ngày 31/12/2019, và cao hơn vào ngày 31/12/2020."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Được xác định cao hơn vào ngày 31/12/2019, và thấp hơn vào ngày 31/12/2020."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Hiểu ngày 31/12 đầu tiên là 31/12/2019 và kiểm kê cuối năm 2020 chính xác. Năm 2019 tồn cuối cao làm giá vốn thấp, lợi nhuận và vốn chủ cao 500.000. Năm 2020 tồn đầu cao làm giá vốn cao và lợi nhuận thấp 500.000, bù sai lệch năm trước nên vốn cuối 2020 trở lại đúng. Nếu tồn cuối 2020 cũng sai thì kết luận này không còn áp dụng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q19",
+                  "number": 19,
+                  "prompt": "Các bước trong chu kỳ kế toán ở công ty thương mại tương tự như ở công ty dịch vụ, ngoại trừ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Công ty thương mại có thể cần có thêm bút toán nhật ký điều chỉnh cho hàng tồn kho."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Công ty thương mại không cần có bảng cân đối thử sau khóa sổ."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Công ty thương mại cần có báo cáo kết quả hoạt động."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Công ty thương mại không cần có bút toán nhật ký khóa sổ."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Khác biệt đặc thù là công ty thương mại có hàng tồn kho và có thể cần điều chỉnh chênh lệch kiểm kê. Cả công ty thương mại và dịch vụ đều cần lập báo cáo, khóa sổ và bảng cân đối thử sau khóa sổ trong chu trình được học.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q20",
+                  "number": 20,
+                  "prompt": "Phát biểu nào sau đây về kế toán dồn tích là sai?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Cơ sở này phù hợp với Chuẩn mực Báo cáo tài chính quốc tế IFRS."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chỉ ghi nhận doanh thu khi nhận được tiền, và chỉ ghi nhận chi phí khi trả tiền."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu được ghi nhận trong kỳ thực hiện dịch vụ."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Các sự kiện làm thay đổi báo cáo tài chính của một công ty được ghi nhận trong các kỳ xảy ra các sự kiện đó."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Chỉ ghi theo lúc thu hoặc chi tiền là cơ sở tiền, không phải dồn tích. Dồn tích ghi doanh thu khi thực hiện và chi phí khi phát sinh, kể cả còn phải thu hoặc phải trả.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q21",
+                  "number": 21,
+                  "prompt": "Thanh toán một khoản nợ phải trả người bán sẽ ảnh hưởng đến các thành phần của phương trình kế toán cơ bản như sau:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giảm vốn chủ sở hữu và giảm nợ phải trả."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tăng tài sản và giảm nợ phải trả."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giảm tài sản và tăng vốn chủ sở hữu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giảm tài sản và giảm nợ phải trả."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Nợ Phải trả người bán / Có Tiền: tiền giảm và nợ giảm cùng số tiền. Trả khoản nợ đã ghi nhận không làm phát sinh thêm chi phí, nên vốn chủ sở hữu không đổi.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q22",
+                  "number": 22,
+                  "prompt": "Nguyên tắc giá lịch sử nêu rõ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chỉ dữ liệu giao dịch có khả năng được thể hiện dưới dạng tiền mới được đưa vào ghi chép kế toán."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài sản nên được ghi nhận bằng giá trị của chúng."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài sản ban đầu được ghi nhận theo giá gốc và được điều chỉnh khi giá hợp lý thay đổi."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Các hoạt động của một đơn vị phải được lưu giữ riêng biệt và tách bạch với chủ sở hữu của nó."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "CÂU DIỄN ĐẠT CHƯA RÕ — THAM KHẢO, KHÔNG TÍNH ĐIỂM. Nguyên tắc giá lịch sử/giá gốc yêu cầu ghi nhận ban đầu theo chi phí thực tế để có tài sản, không tự động đổi theo giá thị trường. B có lẽ là đáp án dự kiến nhưng ảnh chỉ ghi “bằng giá trị của chúng”, thiếu chữ “giá gốc” nên chưa đủ chính xác. A là giả định tiền tệ, D là giả định đơn vị kinh tế; C không mô tả đúng mô hình giá gốc. Giữ nguyên phương án từ ảnh, cần đối chiếu giảng viên. Tham khảo: https://openstax.org/books/principles-financial-accounting/pages/11-summary",
+                  "status": "ambiguous",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q23",
+                  "number": 23,
+                  "prompt": "Bảng cân đối thử sẽ không cân bằng nếu:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Mua vật tư trả chậm được ghi Nợ Vật tư và ghi Có Tiền."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Một bút toán nhật ký được chuyển sổ hai lần."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Khoản thanh toán $450 trả chậm được ghi Nợ Phải trả người bán $45 và ghi Có Tiền $45."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chia cổ tức $100 được ghi Nợ Cổ tức $1,000 và được ghi Có Tiền $100."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "D ghi Nợ 1.000 nhưng Có 100, lệch 900 nên bảng không cân bằng. A sai tài khoản, B ghi trùng cả hai bên, C sai số tiền cả hai bên nhưng đều vẫn giữ tổng Nợ = tổng Có. Cân bằng không chứng minh sổ hoàn toàn đúng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q24",
+                  "number": 24,
+                  "prompt": "Các bút toán điều chỉnh được lập để đảm bảo rằng:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Doanh thu được ghi nhận trong kỳ thực hiện dịch vụ."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Các tài khoản của báo cáo tình hình tài chính và báo cáo kết quả hoạt động có số dư chính xác vào cuối kỳ kế toán."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí được ghi nhận trong kỳ mà chúng phát sinh."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tất cả đều đúng."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Điều chỉnh đưa doanh thu, chi phí về đúng kỳ, đồng thời cập nhật tài sản và nợ phải trả liên quan. Vì thế cả ba mục tiêu A, B, C đều đúng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q25",
+                  "number": 25,
+                  "prompt": "Nếu doanh thu bán hàng thuần là $400,000, giá vốn hàng bán là $310,000 và chi phí hoạt động là $60,000, lợi nhuận gộp là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$30,000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$400,000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$90,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$340,000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Lợi nhuận gộp = 400.000 − 310.000 = 90.000. Chi phí hoạt động 60.000 được trừ sau lợi nhuận gộp; 30.000 là kết quả sau khi trừ thêm chi phí hoạt động, không phải lợi nhuận gộp.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q26",
+                  "number": 26,
+                  "prompt": "Mỗi mục sau đây là một loại (hay nhóm) chính của bút toán điều chỉnh, ngoại trừ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Ghi nhận doanh thu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí trả trước."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu dồn tích."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chi phí dồn tích."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Bốn loại điều chỉnh thường học là chi phí trả trước, doanh thu chưa thực hiện, doanh thu dồn tích và chi phí dồn tích. “Ghi nhận doanh thu” là khái niệm chung, không phải tên một nhóm riêng trong cách phân loại này.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q27",
+                  "number": 27,
+                  "prompt": "Phát biểu nào sau đây về nhật ký là sai?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nó không phải là sổ của bút toán gốc."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nó cho biết nơi lưu giữ ảnh hưởng của một giao dịch hoàn tất."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nó giúp xác định vị trí lỗi vì số tiền ghi Nợ và ghi Có đối với mỗi bút toán có thể dễ dàng so sánh."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nó cung cấp sổ ghi chép theo thời gian của các giao dịch."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Nhật ký chính là sổ ghi chép ban đầu (book of original entry), thể hiện trọn vẹn bút toán và theo thứ tự thời gian. Vì vậy phát biểu phủ nhận điều này là sai. B được hiểu là nơi ghi đầy đủ ảnh hưởng của một giao dịch.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q28",
+                  "number": 28,
+                  "prompt": "Sẽ có kết quả là lợi nhuận gộp nếu:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Doanh thu bán hàng thuần lớn hơn giá vốn hàng bán."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Doanh thu bán hàng thuần lớn hơn chi phí hoạt động."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí hoạt động lớn hơn giá vốn hàng bán."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chi phí hoạt động ít hơn lợi nhuận thuần."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Lợi nhuận gộp = Doanh thu thuần − Giá vốn. Kết quả dương khi doanh thu thuần lớn hơn giá vốn; không cần so với chi phí hoạt động để xác định có lãi gộp hay không.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q29",
+                  "number": 29,
+                  "prompt": "Giá trị hàng có sẵn để bán bao gồm 2 yếu tố: hàng tồn kho đầu kỳ và:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá trị hàng mua."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Hàng tồn kho cuối kỳ."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tất cả các câu trả lời trên đều đúng."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giá vốn hàng bán."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Hàng có sẵn để bán = Tồn đầu kỳ + Giá trị hàng mua trong kỳ (sau điều chỉnh các khoản liên quan). Sau đó hàng có sẵn được chia thành phần đã bán (giá vốn) và tồn cuối kỳ.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q30",
+                  "number": 30,
+                  "prompt": "Bán chịu hàng (chưa thu tiền) NT$7,500 được thực hiện vào ngày 13/6, điều khoản 2/10, n/30. Chấp nhận hàng trả lại NT$500 vào ngày 16/6. Số tiền nhận được khi thanh toán đủ vào ngày 23/6 là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$6,860"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$6,500"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$7,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$6,850"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Công nợ sau trả hàng = 7.500 − 500 = 7.000. Ngày 23/6 nằm trong hạn 10 ngày theo quy ước đề nên được chiết khấu 2%: 7.000 × 2% = 140. Tiền nhận = 7.000 − 140 = NT$6.860. Không tính chiết khấu trên phần hàng đã trả lại.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q31",
+                  "number": 31,
+                  "prompt": "Sự kiện nào sau đây không được ghi trong ghi chép kế toán?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Một nhân viên nghỉ hưu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Một khoản đầu tư bằng tiền vào doanh nghiệp."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Thiết bị được mua chịu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Công ty trả cổ tức bằng tiền."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Riêng sự kiện nhân viên nghỉ hưu, chưa nêu khoản chi hay nghĩa vụ cụ thể, không có số tiền để ghi bút toán. Những khoản trợ cấp/hưu trí thực sự phát sinh vẫn phải ghi nhận. Ba giao dịch còn lại trực tiếp thay đổi các khoản mục kế toán.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q32",
+                  "number": 32,
+                  "prompt": "Điều nào sau đây không phải là một bước trong quy trình kế toán?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Đơn vị kinh tế."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Ghi chép."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Cung cấp thông tin."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Xác định."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Ba hoạt động cơ bản là xác định sự kiện kinh tế → ghi chép → cung cấp thông tin. Đơn vị kinh tế là một giả định về phạm vi kế toán, không phải một bước của quy trình.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q33",
+                  "number": 33,
+                  "prompt": "Lợi nhuận thuần đạt được trong một khoảng thời gian khi:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài sản vượt quá nợ phải trả."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí vượt quá doanh thu."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài sản vượt quá doanh thu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Doanh thu vượt chi phí."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Theo mô hình đơn giản, lợi nhuận thuần = Doanh thu − Chi phí. Doanh thu lớn hơn chi phí thì có lãi; chi phí lớn hơn doanh thu thì lỗ. Tài sản trừ nợ phải trả là vốn chủ sở hữu, không phải lợi nhuận kỳ.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q34",
+                  "number": 34,
+                  "prompt": "Bảng cân đối thử của công ty Jeong có các tài khoản với số dư thông thường: Tiền $5,000; Doanh thu dịch vụ $85,000; Lương và tiền công phải trả $4,000; Chi phí lương và tiền công $40,000; Chi phí thuê $10,000; Vốn cổ phần phổ thông $42,000; Cổ tức $15,000; Thiết bị $61,000. Số tổng cộng cột ghi Nợ là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$216,000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$116,000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$91,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$131,000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Các số dư Nợ: Tiền 5.000 + Thiết bị 61.000 + Chi phí lương 40.000 + Chi phí thuê 10.000 + Cổ tức 15.000 = 131.000. Kiểm tra cột Có: 85.000 + 4.000 + 42.000 = 131.000. Cổ tức có số dư Nợ nhưng không phải chi phí kinh doanh.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q35",
+                  "number": 35,
+                  "prompt": "Tất cả những phần sau là các bước bắt buộc trong chu trình kế toán, ngoại trừ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lập bảng tính nháp."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Ghi nhật ký và chuyển vào tài khoản các bút toán khóa sổ."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lập các báo cáo tài chính."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Ghi nhật ký các giao dịch."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Bảng tính nháp (worksheet) là công cụ hỗ trợ tùy chọn, không phải bước bắt buộc của chu trình. Doanh nghiệp có thể lập báo cáo trực tiếp từ số liệu sổ đã điều chỉnh.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q36",
+                  "number": 36,
+                  "prompt": "Các điều chỉnh đối với chi phí trả trước:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Làm giảm chi phí và tăng tài sản."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Làm giảm tài sản và tăng doanh thu."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Làm giảm tài sản và tăng chi phí."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Làm giảm doanh thu và tăng tài sản."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Khi phần đã trả trước được sử dụng/hết hạn: Nợ Chi phí / Có Tài sản trả trước. Tài sản giảm vì lợi ích đã tiêu dùng và chi phí kỳ hiện tại tăng. Ví dụ bảo hiểm trả trước hết hạn.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q37",
+                  "number": 37,
+                  "prompt": "Khoản điều chỉnh đối với doanh thu dồn tích:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Có mối quan hệ giữa tài khoản nợ phải trả và doanh thu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Làm giảm nợ phải trả và tăng doanh thu."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Làm giảm tài sản và doanh thu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Có mối quan hệ giữa tài khoản tài sản và doanh thu."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Doanh thu đã thực hiện nhưng chưa thu/chưa ghi nhận: Nợ Phải thu khách hàng / Có Doanh thu. Khoản phải thu là tài sản, nên điều chỉnh liên quan đến tài sản và doanh thu, cả hai cùng tăng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q38",
+                  "number": 38,
+                  "prompt": "Những nhân tố ảnh hưởng đến việc lựa chọn phương pháp tính giá hàng tồn kho không bao gồm:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Ảnh hưởng báo cáo kết quả hoạt động."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Ảnh hưởng thuế."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ảnh hưởng báo cáo tình hình tài chính."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Hệ thống hàng tồn kho kê khai thường xuyên với kiểm kê định kỳ."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Trong cách phân loại của giáo trình, ba nhóm tác động chính khi cân nhắc phương pháp dòng chi phí là kết quả hoạt động, tình hình tài chính và thuế. Kê khai thường xuyên/kiểm kê định kỳ là cách theo dõi tồn kho, khác với lựa chọn FIFO/bình quân. Lưu ý bình quân di động và bình quân cuối kỳ có thể cho kết quả khác nhau; D không có nghĩa hệ thống theo dõi hoàn toàn không ảnh hưởng phép tính.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q39",
+                  "number": 39,
+                  "prompt": "Báo cáo kết quả hoạt động của công ty thương mại trình bày từng mục sau, ngoại trừ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lợi nhuận gộp."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Phần hoạt động đầu tư."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giá vốn hàng bán."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Phần doanh thu bán hàng."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Báo cáo kết quả hoạt động thương mại có doanh thu, giá vốn và lợi nhuận gộp. Phần lưu chuyển tiền từ hoạt động đầu tư thuộc Báo cáo lưu chuyển tiền tệ. Thu nhập/lỗ đầu tư có thể xuất hiện trên báo cáo kết quả, nhưng không phải một phần dòng tiền hoạt động đầu tư.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q40",
+                  "number": 40,
+                  "prompt": "Giả định kỳ kế toán quy định rằng:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Các công ty dùng năm tài chính để báo cáo thông tin tài chính."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Có thể chia đời sống kinh tế của một doanh nghiệp thành nhiều kỳ kế toán."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Các công ty phải đợi cho đến khi kết thúc năm dương lịch để lập báo cáo tài chính."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Các công ty ghi nhận thông tin trong kỳ kế toán xảy ra sự kiện."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Giả định kỳ kế toán cho phép chia quá trình hoạt động liên tục thành những khoảng như tháng, quý, năm để báo cáo. Không bắt buộc chờ cuối năm dương lịch; phương án D gần với cơ sở dồn tích.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q41",
+                  "number": 41,
+                  "prompt": "Trong năm 2020, tài sản của công ty Xia Lin đã giảm $500,000 và nợ phải trả giảm $900,000. Do đó vốn chủ sở hữu của nó:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tăng $400,000."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tăng $1,400,000."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giảm $1,400,000."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giảm $400,000."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Vốn chủ = Tài sản − Nợ. Mức thay đổi vốn chủ = −500.000 − (−900.000) = +400.000. Tài sản giảm nhưng nợ giảm nhiều hơn, nên phần thuộc chủ sở hữu tăng.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q42",
+                  "number": 42,
+                  "prompt": "Trước khi chuyển sổ khoản thanh toán $5,000, Phải trả người bán của Green Grocers có số dư thông thường là $16,000. Số dư sau khi chuyển sổ giao dịch này là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$5,000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Không thể xác định."
+                    },
+                    {
+                      "id": "C",
+                      "text": "$21,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$11,000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Phải trả người bán thường có số dư Có. Thanh toán nợ ghi Nợ tài khoản này 5.000, nên số dư còn Có 16.000 − 5.000 = 11.000.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q43",
+                  "number": 43,
+                  "prompt": "Điều nào sau đây không bao gồm trong kiểm kê hàng tồn kho của công ty?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Bao gồm tất cả các câu trên."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Hàng đang chuyển từ công ty khác theo giá FOB điểm đi."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Hàng nhận ký gửi từ công ty khác."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Hàng vận chuyển ký gửi đến công ty khác."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Hàng nhận ký gửi vẫn thuộc bên gửi nên không tính vào tồn kho của bên nhận. Hàng mua FOB điểm đi thuộc người mua khi giao cho bên vận chuyển. Hàng công ty gửi ký gửi vẫn thuộc công ty cho đến khi bán. “Kiểm kê” ở đây được hiểu là xác định tồn kho thuộc quyền sở hữu để báo cáo, không chỉ đếm vật lý tại kho.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q44",
+                  "number": 44,
+                  "prompt": "Báo cáo tài chính báo cáo về tài sản, nợ phải trả và vốn chủ sở hữu là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Báo cáo tình hình tài chính."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Báo cáo kết quả hoạt động."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Báo cáo lợi nhuận giữ lại."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Báo cáo tình hình tài chính phản ánh Tài sản = Nợ phải trả + Vốn chủ sở hữu tại một thời điểm. Báo cáo kết quả phản ánh doanh thu, chi phí trong kỳ. Ảnh nguồn chỉ có ba lựa chọn A–C; giữ nguyên, không tự thêm đáp án D.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q45",
+                  "number": 45,
+                  "prompt": "Phát biểu nào sau đây về tài khoản là đúng?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài khoản là một ghi chép kế toán riêng biệt cho các khoản tăng, giảm của từng khoản mục tài sản, nợ phải trả và vốn chủ sở hữu cụ thể."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Bên trái của tài khoản là bên ghi Có, hoặc giảm."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Phía bên phải của tài khoản là bên ghi Nợ hoặc tăng."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Có các tài khoản riêng cho các khoản mục tài sản và nợ phải trả cụ thể nhưng chỉ có một tài khoản cho các mục vốn chủ sở hữu."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Tài khoản theo dõi riêng từng đối tượng kế toán. Bên trái luôn là Nợ, bên phải luôn là Có; tăng/giảm tùy loại tài khoản. Vốn chủ sở hữu được theo dõi bằng nhiều tài khoản, không chỉ một.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q46",
+                  "number": 46,
+                  "prompt": "Anika Winter kiếm được $400 lương cho tuần cuối tháng 9. Cô sẽ được trả lương vào ngày 1/10. Bút toán điều chỉnh đối với công ty của Anika vào ngày 30/9 là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Không yêu cầu bút toán."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Lương và tiền công phải trả 400; Có Tiền 400"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Chi phí lương và tiền công 400; Có Lương và tiền công phải trả 400"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Chi phí lương và tiền công 400; Có Tiền 400"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Lao động đã phát sinh trong tháng 9 nên ghi chi phí tháng 9 và nghĩa vụ phải trả 400 dù tiền chi ngày 1/10. Ngày 1/10 mới ghi Nợ Lương phải trả / Có Tiền; không ghi chi phí lần thứ hai.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q47",
+                  "number": 47,
+                  "prompt": "Loại tài khoản nào sẽ xuất hiện trong bảng cân đối thử sau khóa sổ?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Các tài khoản tạm thời (danh nghĩa)."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Không có câu trả lời nào là đúng."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Các tài khoản thường xuyên (thực)."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Các tài khoản xuất hiện trong các cột báo cáo kết quả hoạt động của một bảng tính nháp."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Sau khóa sổ, doanh thu, chi phí, cổ tức và Xác định kết quả kinh doanh đã được kết chuyển về 0. Bảng sau khóa sổ chỉ liệt kê các tài khoản thường xuyên còn số dư: tài sản, nợ phải trả, vốn chủ sở hữu.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q48",
+                  "number": 48,
+                  "prompt": "Thực hiện các dịch vụ chưa thu tiền sẽ ảnh hưởng đến các thành phần của phương trình kế toán cơ bản như sau:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tăng tài sản và tăng nợ phải trả."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tăng tài sản và giảm vốn chủ sở hữu."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tăng nợ phải trả và tăng vốn chủ sở hữu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tăng tài sản và tăng vốn chủ sở hữu."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Nợ Phải thu khách hàng / Có Doanh thu dịch vụ. Phải thu làm tài sản tăng; doanh thu làm lợi nhuận và vốn chủ sở hữu tăng. Chưa thu tiền không có nghĩa chưa có doanh thu.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q49",
+                  "number": 49,
+                  "prompt": "Để ghi nhận việc bán hàng hóa thu tiền theo hệ thống kê khai thường xuyên:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Cần hai bút toán nhật ký: một ghi nhận tiền nhận được và doanh thu bán hàng, và một để ghi nhận giá vốn hàng bán và giảm hàng tồn kho."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chỉ cần một bút toán nhật ký để ghi nhận giá vốn hàng bán và giảm hàng tồn kho."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chỉ cần một bút toán nhật ký để ghi nhận tiền và doanh thu bán hàng."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Cần hai bút toán nhật ký: một ghi nhận tiền nhận được và giảm hàng tồn kho, và một để ghi nhận giá vốn hàng bán và doanh thu bán hàng."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Bút toán 1 theo giá bán: Nợ Tiền / Có Doanh thu bán hàng. Bút toán 2 theo giá vốn: Nợ Giá vốn hàng bán / Có Hàng tồn kho. Hai giá trị thường khác nhau; chênh lệch tạo lợi nhuận gộp.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                },
+                {
+                  "id": "nlkt-321-q50",
+                  "number": 50,
+                  "prompt": "Nguyên tắc hoặc giả định cho biết cần ghi nhận các hoạt động (chi phí) trong kỳ công ty sử dụng tài sản hoặc làm phát sinh nợ phải trả để tạo ra doanh thu là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giả định chi phí."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Giả định kỳ kế toán."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nguyên tắc ghi nhận chi phí."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nguyên tắc ghi nhận doanh thu."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Nguyên tắc ghi nhận chi phí yêu cầu phản ánh chi phí vào kỳ lợi ích được tiêu dùng hoặc nghĩa vụ phát sinh để tạo doanh thu. Thời điểm trả tiền có thể sớm hoặc muộn hơn kỳ ghi chi phí.",
+                  "status": "verified",
+                  "tags": [
+                    "Ôn kết môn",
+                    "Đề 321"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

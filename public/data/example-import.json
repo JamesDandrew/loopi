@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "accounting-example",
+  "title": "Bổ sung kiến thức kế toán",
+  "updatedAt": "2026-10-24T10:00:00.000Z",
+  "subjects": [
+    {
+      "id": "nguyen-ly-ke-toan",
+      "title": "Nguyên lý kế toán",
+      "chapters": [
+        {
+          "id": "phuong-trinh-ke-toan",
+          "title": "Phương trình kế toán",
+          "sets": [
+            {
+              "id": "nlkt-bo-sung-01",
+              "title": "Bài tập bổ sung 01",
+              "timeLimitMinutes": 10,
+              "questions": [
+                {
+                  "id": "nlkt-bo-sung-01-q01",
+                  "number": 1,
+                  "prompt": "Một doanh nghiệp có tổng tài sản 500 triệu đồng và nợ phải trả 180 triệu đồng. Vốn chủ sở hữu là bao nhiêu?",
+                  "options": [
+                    {"id": "A", "text": "680 triệu đồng"},
+                    {"id": "B", "text": "320 triệu đồng"},
+                    {"id": "C", "text": "180 triệu đồng"},
+                    {"id": "D", "text": "500 triệu đồng"}
+                  ],
+                  "correctAnswers": ["B"],
+                  "explanation": "Vốn chủ sở hữu = Tài sản − Nợ phải trả = 500 − 180 = 320 triệu đồng.",
+                  "tags": ["Tổng quan", "Bài tập"],
+                  "status": "verified"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

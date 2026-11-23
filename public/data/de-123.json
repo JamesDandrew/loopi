@@ -1,0 +1,2937 @@
+{
+  "schemaVersion": 1,
+  "id": "nlkt-123-ket-mon",
+  "title": "123 kết môn",
+  "updatedAt": "2026-11-23T05:00:00Z",
+  "subjects": [
+    {
+      "id": "nguyen-ly-ke-toan",
+      "title": "Nguyên lý kế toán",
+      "chapters": [
+        {
+          "id": "on-tap-ket-mon-123",
+          "title": "123 kết môn",
+          "sets": [
+            {
+              "id": "nlkt-123-de-01",
+              "title": "123 kết môn · Đề 01",
+              "description": "Bộ ôn tập 80 câu từ 2 mã đề ảnh gốc. Giải thích hiện sau khi nộp; một số câu gốc có nhiều đáp án đúng/thiếu điều kiện được ghi chú. Thời gian thi thử mặc định 60 phút vì tệp nguồn không quy định thời lượng.",
+              "timeLimitMinutes": 60,
+              "questions": [
+                {
+                  "id": "nlkt-123-1-01",
+                  "number": 1,
+                  "prompt": "Mua vật tư nhập kho £1,510 đã được ghi nợ tài khoản Vật tư £1,150 và ghi có tài khoản Phải trả người bán £1,150. Bút toán sửa sai là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Phải trả người bán 1,510 / Có Tiền 1,510"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Vật tư 1,510 / Có Phải trả người bán 1,510"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Phải trả người bán 360 / Có Vật tư 360"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Vật tư 360 / Có Phải trả người bán 360"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Đã ghi nhận 1.150 thay vì 1.510, thiếu 360 ở cả hai bên. Bổ sung Nợ Vật tư 360 và Có Phải trả người bán 360 để đưa số dư về đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-02",
+                  "number": 2,
+                  "prompt": "Các bước sau là bắt buộc trong một chu trình kế toán, ngoại trừ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lập báo cáo tài chính."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Điều chỉnh."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi bút toán nhật ký các giao dịch."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Sửa sai."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Sửa sai chỉ phát sinh khi có sai sót; không phải bước bắt buộc ở mọi kỳ. Ghi nhật ký, điều chỉnh khi cần và lập báo cáo là các công việc thuộc chu trình kế toán.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-03",
+                  "number": 3,
+                  "prompt": "Câu nào sau đây là đúng?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ ngắn hạn là các khoản nợ chưa đến hạn ít nhất 18 tháng."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ ngắn hạn là những khoản nợ quá một năm."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ dài hạn là các khoản nợ chưa đến hạn ít nhất sáu tháng."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ dài hạn là những khoản nợ quá một năm."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Theo phân loại thông thường, nợ dài hạn có thời hạn thanh toán còn lại trên 12 tháng; nợ ngắn hạn thường đến hạn trong 12 tháng hoặc chu kỳ kinh doanh. Đề dùng chữ “quá một năm” chưa thật chặt chẽ nếu hiểu là “quá hạn”.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-04",
+                  "number": 4,
+                  "prompt": "Tài khoản nào sau đây không nằm trong bút toán khóa sổ?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Khấu hao lũy kế"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Doanh thu dịch vụ"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí khấu hao"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Cổ tức"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Khấu hao lũy kế là tài khoản thường xuyên (điều chỉnh giảm tài sản), tiếp tục có số dư sang kỳ sau. Bút toán khóa sổ chỉ đóng các tài khoản tạm thời như doanh thu, chi phí và cổ tức.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-05",
+                  "number": 5,
+                  "prompt": "Tài khoản nào sau đây không còn số dư sau khóa sổ?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chi phí trả trước"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Doanh thu chưa thực hiện"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Khấu hao lũy kế"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Doanh thu là tài khoản tạm thời, được kết chuyển khi khóa sổ nên số dư cuối cùng bằng 0. Chi phí trả trước, doanh thu chưa thực hiện và khấu hao lũy kế là tài khoản thường xuyên.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-06",
+                  "number": 6,
+                  "prompt": "Khi lập báo cáo tài chính cho một công ty, lợi nhuận thuần từ báo cáo kết quả hoạt động được đem sang và có trong báo cáo nào?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Báo cáo tình hình tài chính"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Báo cáo tình hình tài chính và báo cáo lưu chuyển tiền tệ"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Báo cáo lợi nhuận giữ lại"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Không có trong các báo cáo lợi nhuận giữ lại và báo cáo tình hình tài chính"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Lợi nhuận thuần được đưa vào báo cáo lợi nhuận giữ lại: Lợi nhuận giữ lại cuối kỳ = đầu kỳ + lợi nhuận thuần − cổ tức. Số cuối kỳ sau đó chuyển sang vốn chủ trên báo cáo tình hình tài chính.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-07",
+                  "number": 7,
+                  "prompt": "Khoản mục nào là một giả định trong báo cáo tài chính?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Hoạt động liên tục"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Có thể so sánh"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Kịp thời"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Dễ hiểu"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Hoạt động liên tục là giả định kế toán rằng doanh nghiệp tiếp tục hoạt động trong tương lai có thể dự đoán được. Dễ hiểu, kịp thời, có thể so sánh là đặc tính chất lượng của thông tin.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-08",
+                  "number": 8,
+                  "prompt": "Công thức nào sau đây không đúng?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chi phí hoạt động - giá vốn hàng bán = lợi nhuận gộp"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Lợi nhuận gộp - chi phí hoạt động = lợi nhuận thuần"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu bán hàng - giá vốn hàng bán - chi phí hoạt động = lợi nhuận thuần"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Lợi nhuận thuần + chi phí hoạt động = lợi nhuận gộp"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Lợi nhuận gộp = doanh thu thuần − giá vốn hàng bán, không phải chi phí hoạt động − giá vốn. Lợi nhuận thuần (trong mô hình đơn giản của đề) = lợi nhuận gộp − chi phí hoạt động.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-09",
+                  "number": 9,
+                  "prompt": "Loại tài khoản nào xuất hiện trên bảng cân đối thử sau điều chỉnh?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài khoản thường xuyên"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài khoản tạm thời"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Cả tài khoản thường xuyên và tài khoản tạm thời"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chỉ các tài khoản trên Báo cáo tình hình tài chính"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Bảng cân đối thử sau điều chỉnh được lập trước khóa sổ, vì thế vẫn có cả tài khoản thường xuyên (tài sản, nợ, vốn) và tạm thời (doanh thu, chi phí).",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-10",
+                  "number": 10,
+                  "prompt": "Báo cáo kết quả hoạt động của công ty A trong tháng 7 cho thấy lợi nhuận thuần $4,000 dựa trên số liệu: Doanh thu dịch vụ $8,700, chi phí tiền lương $2,500, chi phí vật tư $1,700 và chi phí tiện ích $500. Khi xem xét báo cáo kết quả hoạt động thì phát hiện bảo hiểm hết hạn trong tháng 7 là $700 đã bị bỏ qua. Sau khi điều chỉnh phát hiện trên thì lợi nhuận thuần trong tháng 7 của công ty là bao nhiêu?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$5,400"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$4,700"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$4,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$3,300"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Lợi nhuận ban đầu 4.000 chưa tính 700 chi phí bảo hiểm đã hết hạn. Ghi bổ sung chi phí làm giảm lợi nhuận: 4.000 − 700 = 3.300.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-11",
+                  "number": 11,
+                  "prompt": "Tài khoản nào sau đây thường sẽ xuất hiện trong sổ cái tài khoản của công ty thương mại sử dụng hệ thống kê khai thường xuyên?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá vốn hàng bán"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Mua hàng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí vận chuyển hàng mua"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chiết khấu mua hàng"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Kê khai thường xuyên ghi nhận giá vốn ngay mỗi lần bán hàng nên có tài khoản Giá vốn hàng bán. Những tài khoản “Mua hàng”, “Chiết khấu mua hàng” riêng thường dùng trong kiểm kê định kỳ.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-12",
+                  "number": 12,
+                  "prompt": "Theo hệ thống kê khai thường xuyên, việc mua hàng hóa để bán lại được ghi nợ vào:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài khoản hàng hóa tồn kho"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài khoản mua hàng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài khoản vật tư"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài khoản giá vốn hàng bán"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Theo kê khai thường xuyên, mua hàng để bán làm tăng Hàng hóa tồn kho (ghi Nợ). Chưa ghi vào Giá vốn hàng bán cho tới khi hàng được bán.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-13",
+                  "number": 13,
+                  "prompt": "Nếu không thực hiện bút toán điều chỉnh cho doanh thu dồn tích:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài sản sẽ được xác định cao hơn"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí sẽ được xác định thấp hơn"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Vốn chủ sở hữu sẽ được đánh giá thấp"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Doanh thu sẽ được xác định cao hơn"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Doanh thu đã phát sinh nhưng chưa ghi nhận làm thiếu bút toán Nợ Phải thu/Có Doanh thu. Vì vậy tài sản, doanh thu, lợi nhuận và vốn chủ sở hữu đều bị ghi thấp.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-14",
+                  "number": 14,
+                  "prompt": "Sue Smiley đã thực hiện dịch vụ CPA cho một khách hàng trị giá $500 nhưng chưa lập hóa đơn cho khách hàng vào cuối kỳ kế toán. Sue phải thực hiện bút toán điều chỉnh nào?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Tài khoản phải thu / Có Doanh thu chưa thực hiện"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Tài khoản phải thu / Có Doanh thu dịch vụ"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Tiền / Có Doanh thu chưa thực hiện"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Doanh thu chưa thực hiện / Có Doanh thu dịch vụ"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Dịch vụ trị giá 500 đã hoàn thành nhưng chưa lập hóa đơn/thu tiền. Theo dồn tích, ghi Nợ Phải thu khách hàng 500, Có Doanh thu dịch vụ 500.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-15",
+                  "number": 15,
+                  "prompt": "Điều chỉnh đối với doanh thu chưa thực hiện:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Làm giảm tài sản và giảm doanh thu."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Làm tăng doanh thu và tăng chi phí."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Làm tăng tài sản và tăng doanh thu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Làm giảm nợ phải trả và tăng doanh thu."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Doanh thu chưa thực hiện là một khoản nợ phải trả vì đã nhận tiền nhưng chưa hoàn thành nghĩa vụ. Khi thực hiện dịch vụ, ghi Nợ Doanh thu chưa thực hiện/Có Doanh thu: nợ giảm, doanh thu tăng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-16",
+                  "number": 16,
+                  "prompt": "Sau đây là thông tin được chọn từ J Corporation cho năm tài chính kết thúc vào ngày 31 tháng 10 năm 2018: Nhận tiền từ khách hàng $300.000. Doanh thu thực hiện $350.000. Tiền chi trả $170.000. Tiền trả cho máy tính vào ngày 1 tháng 11 năm 2007, sẽ được sử dụng trong 3 năm (khấu hao hằng năm là $16.000): $48.000. Chi phí phát sinh, không bao gồm khấu hao $200.000. Vay ngắn hạn, một phần trong số đó đã được sử dụng để thanh toán $100.000 máy tính. Dựa trên cơ sở kế toán dồn tích, lợi nhuận thuần của J Corporation là bao nhiêu trong năm kết thúc ngày 31 tháng 10 năm 2018?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$82.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$114.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$150.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$134.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Theo ý định của đề, lợi nhuận dồn tích = 350.000 doanh thu đã thực hiện − 200.000 chi phí phát sinh − 16.000 khấu hao = 134.000. Khoản vay không phải doanh thu; tiền thu/chi khác thời điểm ghi nhận. Lưu ý: đề ghi mua máy tính năm 2007 nhưng hỏi năm 2018 và khấu hao 3 năm; nếu đúng là 2007 thì máy đã khấu hao hết trước 2018. Câu có lỗi mốc năm, cần xác minh với giảng viên.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "ambiguous",
+                  "note": "Dữ kiện năm mua tài sản có thể sai: đề ghi 2007 nhưng năm tính là 2018; đáp án dự kiến dựa trên khấu hao trong kỳ."
+                },
+                {
+                  "id": "nlkt-123-1-17",
+                  "number": 17,
+                  "prompt": "Trong hệ thống kê khai thường xuyên, tài khoản Giá vốn hàng bán được sử dụng:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chỉ khi bán hàng hóa xảy ra"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chỉ khi bán hàng hóa chưa thu tiền khách hàng xảy ra"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chỉ khi một giao dịch bán hàng hóa thu tiền xảy ra"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Bất cứ khi nào có bán hàng hóa hoặc hàng bán bị trả lại"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Trong kê khai thường xuyên, lúc bán hàng ghi Có Hàng tồn kho/Nợ Giá vốn; khi khách trả lại hàng đủ điều kiện nhập kho thì ghi ngược để giảm Giá vốn. Do đó tài khoản được dùng cả khi bán lẫn trả lại.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-18",
+                  "number": 18,
+                  "prompt": "Doanh thu bán hàng thường được ghi nhận khi:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tiền được nhận từ việc bán chịu"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Các bút toán điều chỉnh được thực hiện"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Hàng hóa đã được chuyển giao từ người bán sang người mua"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nhận được một đơn đặt hàng"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Doanh thu bán hàng thường được ghi nhận khi doanh nghiệp đã chuyển quyền kiểm soát hàng hóa và hoàn thành nghĩa vụ giao hàng theo giao dịch, không phụ thuộc đã thu tiền hay chưa. Đơn đặt hàng chưa đủ.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-19",
+                  "number": 19,
+                  "prompt": "Nhân viên của một xưởng sản xuất đồ nội thất làm thêm giờ để hoàn thành đơn hàng được bán vào ngày 28 tháng 2. Vào đầu tháng 3, công ty gửi một thông báo nợ cho nhân viên và thanh toán được nhận vào giữa tháng 3. Tiền lương làm thêm giờ nên được ghi nhận vào chi phí trong:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tháng 3"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Thời kỳ mà người lao động nhận được séc của họ"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tháng 2"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Không phải tháng hai, cũng không phải tháng ba mà tùy thuộc vào thời điểm thanh toán"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Theo nguyên tắc phù hợp và kế toán dồn tích, chi phí làm thêm gắn với đơn hàng đã hoàn thành/bán tháng 2 được ghi nhận cho tháng 2, không đợi đến khi chi trả tháng 3.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-20",
+                  "number": 20,
+                  "prompt": "Khi hàng hóa được trả lại liên quan đến việc bán hàng thu tiền trước đó:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Không nên sử dụng tài khoản hàng bán bị trả lại"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài khoản tiền sẽ được ghi có"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài khoản hàng bán bị trả lại sẽ được ghi có"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài khoản phải thu sẽ được ghi có"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Hàng bán thu tiền ngay bị trả lại và người bán hoàn lại tiền thì tiền mặt giảm: Có Tiền; đồng thời ghi Nợ Hàng bán bị trả lại (hoặc tài khoản giảm trừ doanh thu).",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-21",
+                  "number": 21,
+                  "prompt": "Trong một hệ thống kê khai thường xuyên, người mua trả lại hàng hóa bị lỗi được ghi lại bằng cách ghi có:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giảm giá hàng mua"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Hàng mua trả lại"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Hàng hóa tồn kho"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Mua hàng"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Trong kê khai thường xuyên, người mua trả lại hàng đã mua: ghi Có Hàng hóa tồn kho để giảm tồn kho và Nợ Phải trả người bán (hoặc Tiền). Tài khoản “Hàng mua trả lại” riêng thường dùng kiểm kê định kỳ.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-22",
+                  "number": 22,
+                  "prompt": "Bảng cân đối thử chưa điều chỉnh:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chỉ có những tài khoản thường xuyên"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chỉ có những tài khoản tạm thời"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Có thể có các tài khoản thường xuyên và tạm thời"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Thể hiện cân bằng khi doanh thu - chi phí = lợi nhuận"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Bảng cân đối thử chưa điều chỉnh được lập trước các bút toán điều chỉnh và khóa sổ nên có thể bao gồm cả tài khoản thường xuyên lẫn tạm thời. Cân đối Nợ = Có không đồng nghĩa với doanh thu − chi phí = lợi nhuận.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-23",
+                  "number": 23,
+                  "prompt": "Trong năm 2018, công ty A đã tạo ra doanh thu 60.000 đô la. Các chi phí của công ty như sau: Giá vốn hàng bán là 30.000 đô la, chi phí hoạt động là 12.000 đô la và lỗ khi bán thiết bị 2.000 đô la. Lợi nhuận gộp của công ty là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$30,000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$18,000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$60,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$16,000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Lợi nhuận gộp = doanh thu − giá vốn = 60.000 − 30.000 = 30.000. Chi phí hoạt động và lỗ thanh lý thiết bị ảnh hưởng lợi nhuận thuần, không ảnh hưởng lợi nhuận gộp.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-24",
+                  "number": 24,
+                  "prompt": "Phần chi phí hoạt động trong báo cáo kết quả hoạt động của một nhà bán buôn sẽ không bao gồm:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá vốn hàng bán"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí bảo hiểm"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí tiện ích"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chi phí vận chuyển"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Giá vốn hàng bán trình bày riêng, nằm trước lợi nhuận gộp, không thuộc nhóm chi phí hoạt động. Bảo hiểm, tiện ích và vận chuyển bán hàng thường là chi phí hoạt động.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-25",
+                  "number": 25,
+                  "prompt": "Bước cuối cùng trong quy trình ghi chép là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lập bảng cân đối thử"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Phân tích giao dịch"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi bút toán cho giao dịch vào nhật ký"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chuyển sổ từ nhật ký vào tài khoản sổ cái"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Trong chu trình ghi chép: phân tích giao dịch → ghi nhật ký → chuyển (đăng) từ nhật ký sang sổ cái. Sau đó mới dùng sổ cái để lập bảng cân đối thử.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-26",
+                  "number": 26,
+                  "prompt": "Chuyển sổ diễn ra trong quy trình nào?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Sổ tài khoản -> Phân tích -> Nhật ký"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nhật ký -> Phân tích -> Sổ tài khoản"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nhật ký -> Sổ tài khoản -> Phân tích"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Phân tích -> Nhật ký -> Sổ tài khoản"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Trình tự hợp lý là phân tích giao dịch → ghi nhận vào Nhật ký → chuyển sổ vào các tài khoản Sổ cái. “Chuyển sổ” là bước đi từ nhật ký sang sổ cái.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-27",
+                  "number": 27,
+                  "prompt": "Trả $300 tiền thuê nhà cho tháng 3, ghi bút toán:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Chi phí trả trước 300 / Có Tiền 300"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Chi phí thuê 300 / Có Tiền 300"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Chi phí thuê 300 / Có Phải trả người bán 300"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Tiền thuê phải trả / Có Doanh thu cho thuê"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Tiền thuê thuộc tháng 3 và được trả cho đúng kỳ sử dụng nên ghi Nợ Chi phí thuê 300/Có Tiền 300. Chi phí trả trước chỉ phù hợp khi trả cho kỳ tương lai.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-28",
+                  "number": 28,
+                  "prompt": "Hàng mua đang đi đường:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chưa nhận bàn giao nên không thuộc hàng tồn kho"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Không thuộc hàng tồn kho"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Còn thiếu chứng từ nên không thuộc hàng tồn kho"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Thuộc hàng tồn kho"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Hàng mua đang đi đường được tính là tồn kho của bên mua nếu quyền sở hữu/rủi ro đã chuyển (ví dụ FOB điểm gửi). Nếu FOB điểm đến và chưa bàn giao thì vẫn là tồn kho bên bán. Đề thiếu điều kiện giao hàng; phương án chọn theo ý đề không phải luôn đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "ambiguous",
+                  "note": "Thiếu điều kiện chuyển giao quyền sở hữu trong vận chuyển; cần xác nhận điều khoản giao hàng."
+                },
+                {
+                  "id": "nlkt-123-1-29",
+                  "number": 29,
+                  "prompt": "Tài khoản Nợ phải trả (Liability accounts):",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ phải trả là lời hứa miệng hoặc ngụ ý phải thanh toán sau, thường phát sinh từ việc mua hàng."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ phải trả là quyền lợi của doanh nghiệp đối với chủ nợ, nghĩa là chủ nợ có nghĩa vụ chuyển giao tài sản hoặc cung cấp sản phẩm hoặc dịch vụ cho doanh nghiệp."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ phải trả là nghĩa vụ phải thực hiện cho chủ nợ đối với tài sản, có nghĩa là doanh nghiệp có nghĩa vụ chuyển giao tài sản hoặc cung cấp sản phẩm hoặc dịch vụ cho các chủ nợ."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tiền đã ứng trước cho người bán."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Nợ phải trả là nghĩa vụ hiện tại của doanh nghiệp đối với bên khác; khi thanh toán, doanh nghiệp phải chuyển giao tài sản hoặc cung cấp hàng hóa/dịch vụ. Ứng trước cho người bán thường là tài sản.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-30",
+                  "number": 30,
+                  "prompt": "Phương pháp nhập trước xuất trước - FIFO:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giả định rằng lô hàng nào được mua đầu tiên thì còn nằm trong tồn kho cuối kỳ"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Giả định rằng lô hàng nào được mua đầu tiên thì được xuất bán sau cùng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giả định rằng lô hàng nào được mua sau cùng thì được xuất bán trước"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giả định rằng lô hàng nào được mua đầu tiên thì được xuất bán trước hết"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "FIFO giả định hàng nhập trước được xuất trước. Khi giá tăng, tồn kho cuối kỳ thường gồm các lô nhập gần đây có đơn giá mới hơn.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-31",
+                  "number": 31,
+                  "prompt": "Công ty áp dụng hệ thống kiểm kê định kỳ và phương pháp FIFO. Đầu kỳ tồn kho 10 cái, đơn giá 100; trong kỳ nhập kho 50 cái, đơn giá 110; cuối kỳ kiểm kê còn 20 cái tồn kho. Tính giá trị hàng xuất trong kỳ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "3.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "4.500"
+                    },
+                    {
+                      "id": "C",
+                      "text": "6.280"
+                    },
+                    {
+                      "id": "D",
+                      "text": "4.300"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Tổng hàng có thể bán = 10×100 + 50×110 = 6.500. FIFO: 20 hàng tồn cuối thuộc lô 110 nên tồn cuối 2.200. Giá vốn hàng xuất = 6.500 − 2.200 = 4.300.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-32",
+                  "number": 32,
+                  "prompt": "Báo cáo kết quả hoạt động (Income Statement):",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Các tài khoản trên báo cáo này là các tài khoản thường xuyên"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Báo cáo kết quả hoạt động thể hiện tính cân bằng của phương trình kế toán"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Là một báo cáo về tình hình doanh thu, thu nhập và chi phí tại một thời điểm nhất định"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Là một báo cáo về tình hình doanh thu, thu nhập và chi phí phát sinh trong một kỳ kế toán"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Báo cáo kết quả hoạt động phản ánh doanh thu, thu nhập và chi phí phát sinh trong MỘT KỲ kế toán. Báo cáo tình hình tài chính mới phản ánh trạng thái tại một thời điểm.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-33",
+                  "number": 33,
+                  "prompt": "Tồn kho đầu kỳ + Nhập trong kỳ - Tồn kho cuối kỳ = Giá vốn hàng bán. Do vậy, tồn kho cuối kỳ bị ghi thấp hơn 3.000 thì sẽ làm cho:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá vốn hàng bán trong kỳ bị ghi cao hơn 3.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí hoạt động bị ghi thấp hơn 3.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lợi nhuận thuần bị ghi cao hơn 3.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Lợi nhuận bị ghi thấp hơn 3.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Nếu tồn kho cuối kỳ ghi THẤP 3.000, theo công thức Giá vốn = tồn đầu + nhập − tồn cuối, giá vốn bị ghi CAO 3.000; vì vậy lợi nhuận bị ghi THẤP 3.000. Trong Đề 01, A và D đều đúng theo logic kế toán, nên đây là câu bị trùng đáp án đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified",
+                  "note": "Đề 01 có hai phương án đúng (A/D); cả hai được chấm đúng.",
+                  "acceptedAnswers": [
+                    "A",
+                    "D"
+                  ]
+                },
+                {
+                  "id": "nlkt-123-1-34",
+                  "number": 34,
+                  "prompt": "Tồn kho đầu kỳ + Nhập trong kỳ - Tồn kho cuối kỳ = Giá vốn hàng bán. Do vậy, tồn kho cuối kỳ bị ghi cao hơn 3.000 thì sẽ làm cho:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lợi nhuận bị ghi thấp hơn 3.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí hoạt động bị ghi thấp hơn 3.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lợi nhuận thuần bị ghi cao hơn 3.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giá vốn hàng bán trong kỳ bị ghi cao hơn 3.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Nếu tồn kho cuối kỳ ghi CAO 3.000, giá vốn sẽ ghi THẤP 3.000, khiến lợi nhuận gộp và lợi nhuận thuần ghi CAO 3.000 (giả sử các yếu tố khác giữ nguyên).",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-35",
+                  "number": 35,
+                  "prompt": "Giao dịch “Trong tháng công ty có phát sinh chi phí quảng cáo nhưng chưa trả tiền” ảnh hưởng như thế nào đến phương trình kế toán?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài sản giảm, vốn chủ sở hữu giảm"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài sản tăng, vốn chủ sở hữu tăng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ phải trả tăng, vốn chủ sở hữu giảm"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài sản tăng, nợ phải trả tăng"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Chi phí quảng cáo phát sinh nhưng chưa trả làm tăng Phải trả (nợ phải trả). Chi phí làm giảm lợi nhuận, nên làm giảm vốn chủ sở hữu. Tài sản chưa đổi.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-36",
+                  "number": 36,
+                  "prompt": "Nếu trong kỳ tổng nợ phải trả tăng thêm $30.000 và vốn chủ sở hữu tăng thêm $10.000, thì tổng tài sản sẽ tăng hay giảm và số tiền tăng, giảm là bao nhiêu?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giảm $20.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tăng $40.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giảm $40.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tăng $20.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Phương trình Tài sản = Nợ phải trả + Vốn chủ sở hữu. Biến động tài sản = +30.000 + 10.000 = +40.000.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-37",
+                  "number": 37,
+                  "prompt": "Lô hàng A có giá gốc 100, cuối kỳ giá bán dự kiến là 80, chi phí vận chuyển và phí khác cho việc bán là 5. Giá trị thuần có thể thực hiện là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "80"
+                    },
+                    {
+                      "id": "B",
+                      "text": "105"
+                    },
+                    {
+                      "id": "C",
+                      "text": "15"
+                    },
+                    {
+                      "id": "D",
+                      "text": "75"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Giá trị thuần có thể thực hiện = giá bán ước tính − chi phí cần để bán = 80 − 5 = 75. Giá gốc 100 là dữ kiện để so sánh khi đánh giá hàng tồn kho, không dùng tính NRV.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-38",
+                  "number": 38,
+                  "prompt": "Phát biểu sau đây: “Các công ty chỉ bao gồm trong ghi chép kế toán các dữ liệu giao dịch có thể được thể hiện bằng tiền” liên quan đến nguyên tắc hay giả định kế toán nào sau đây?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nguyên tắc ghi nhận doanh thu"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nguyên tắc giá gốc"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giả định đơn vị kinh tế"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giả định đơn vị tiền tệ"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Giả định đơn vị tiền tệ yêu cầu chỉ các giao dịch/sự kiện đo lường được bằng tiền mới được ghi nhận trong sổ sách kế toán.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-1-39",
+                  "number": 39,
+                  "prompt": "Công ty áp dụng hệ thống kê khai thường xuyên và phương pháp tính giá xuất kho FIFO. Đầu kỳ tồn kho 10 cái, đơn giá 100; trong kỳ nhập kho 50 cái, đơn giá 110; xuất kho 40 cái, tồn kho 20 cái. Viết cách tính tồn kho cuối kỳ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "[(10 × 100) + (50 × 110)] - [(10 × 100) + (30 × 110)] = 2.200"
+                    },
+                    {
+                      "id": "B",
+                      "text": "20 × 110 = 2.200"
+                    },
+                    {
+                      "id": "C",
+                      "text": "50 × 110 - 30 × 110 = 2.200"
+                    },
+                    {
+                      "id": "D",
+                      "text": "[(10 × 100) + (40 × 110)] - [(10 × 100) + (30 × 110)] = 1.100"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "FIFO xuất trước 10 đơn vị giá 100 và 30 đơn vị giá 110, nên tồn kho cuối 20 đơn vị giá 110 = 2.200. Các cách A, B, C đều tính ra 2.200 với dữ kiện này; câu hỏi yêu cầu một đáp án nhưng lại có ba phép tính tương đương đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified",
+                  "note": "Đề có nhiều đáp án cùng đúng (A/B/C); mặc định hiển thị B là phép tính ngắn nhất.",
+                  "acceptedAnswers": [
+                    "A",
+                    "B",
+                    "C"
+                  ]
+                },
+                {
+                  "id": "nlkt-123-1-40",
+                  "number": 40,
+                  "prompt": "Quy trình kế toán được sắp xếp thứ tự đúng như sau:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Xác định, Cung cấp thông tin, Ghi chép"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Xác định, Ghi chép, Cung cấp thông tin"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Cung cấp thông tin, Ghi chép, Xác định"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Ghi chép, Xác định, Cung cấp thông tin"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Quy trình kế toán khái quát gồm xác định giao dịch/sự kiện có liên quan → ghi chép → tổng hợp và cung cấp thông tin cho người dùng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 01"
+                  ],
+                  "status": "verified"
+                }
+              ]
+            },
+            {
+              "id": "nlkt-123-de-02",
+              "title": "123 kết môn · Đề 02",
+              "description": "Bộ ôn tập 80 câu từ 2 mã đề ảnh gốc. Giải thích hiện sau khi nộp; một số câu gốc có nhiều đáp án đúng/thiếu điều kiện được ghi chú. Thời gian thi thử mặc định 60 phút vì tệp nguồn không quy định thời lượng.",
+              "timeLimitMinutes": 60,
+              "questions": [
+                {
+                  "id": "nlkt-123-2-01",
+                  "number": 1,
+                  "prompt": "Công thức nào sau đây không đúng?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chi phí hoạt động - giá vốn hàng bán = lợi nhuận gộp"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Doanh thu bán hàng - giá vốn hàng bán - chi phí hoạt động = lợi nhuận thuần"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lợi nhuận gộp - chi phí hoạt động = lợi nhuận thuần"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Lợi nhuận thuần + chi phí hoạt động = lợi nhuận gộp"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Lợi nhuận gộp = doanh thu thuần − giá vốn hàng bán, không phải chi phí hoạt động − giá vốn. Lợi nhuận thuần (trong mô hình đơn giản của đề) = lợi nhuận gộp − chi phí hoạt động.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-02",
+                  "number": 2,
+                  "prompt": "Câu nào sau đây là đúng?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ dài hạn là các khoản nợ chưa đến hạn ít nhất sáu tháng."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ ngắn hạn là những khoản nợ quá một năm."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ dài hạn là những khoản nợ quá một năm."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ ngắn hạn là các khoản nợ chưa đến hạn ít nhất 18 tháng."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Theo phân loại thông thường, nợ dài hạn có thời hạn thanh toán còn lại trên 12 tháng; nợ ngắn hạn thường đến hạn trong 12 tháng hoặc chu kỳ kinh doanh. Đề dùng chữ “quá một năm” chưa thật chặt chẽ nếu hiểu là “quá hạn”.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-03",
+                  "number": 3,
+                  "prompt": "Các bước sau là bắt buộc trong một chu trình kế toán, ngoại trừ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lập báo cáo tài chính."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Điều chỉnh."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi bút toán nhật ký các giao dịch."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Sửa sai."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Sửa sai chỉ phát sinh khi có sai sót; không phải bước bắt buộc ở mọi kỳ. Ghi nhật ký, điều chỉnh khi cần và lập báo cáo là các công việc thuộc chu trình kế toán.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-04",
+                  "number": 4,
+                  "prompt": "Mua vật tư nhập kho £1,510 đã được ghi nợ tài khoản Vật tư £1,150 và ghi có tài khoản Phải trả người bán £1,150. Bút toán sửa sai là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Phải trả người bán 1,510 / Có Tiền 1,510"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Vật tư 1,510 / Có Phải trả người bán 1,510"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Phải trả người bán 360 / Có Vật tư 360"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Vật tư 360 / Có Phải trả người bán 360"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Đã ghi nhận 1.150 thay vì 1.510, thiếu 360 ở cả hai bên. Bổ sung Nợ Vật tư 360 và Có Phải trả người bán 360 để đưa số dư về đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-05",
+                  "number": 5,
+                  "prompt": "Theo hệ thống kê khai thường xuyên, việc mua hàng hóa để bán lại được ghi nợ vào:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tài khoản hàng hóa tồn kho"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài khoản mua hàng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài khoản vật tư"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài khoản giá vốn hàng bán"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Theo kê khai thường xuyên, mua hàng để bán làm tăng Hàng hóa tồn kho (ghi Nợ). Chưa ghi vào Giá vốn hàng bán cho tới khi hàng được bán.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-06",
+                  "number": 6,
+                  "prompt": "Tài khoản nào sau đây thường sẽ xuất hiện trong sổ cái tài khoản của công ty thương mại sử dụng hệ thống kê khai thường xuyên?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá vốn hàng bán"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Mua hàng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí vận chuyển hàng mua"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chiết khấu mua hàng"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Kê khai thường xuyên ghi nhận giá vốn ngay mỗi lần bán hàng nên có tài khoản Giá vốn hàng bán. Những tài khoản “Mua hàng”, “Chiết khấu mua hàng” riêng thường dùng trong kiểm kê định kỳ.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-07",
+                  "number": 7,
+                  "prompt": "Tài khoản nào sau đây không nằm trong bút toán khóa sổ?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Khấu hao lũy kế"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Doanh thu dịch vụ"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí khấu hao"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Cổ tức"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Khấu hao lũy kế là tài khoản thường xuyên (điều chỉnh giảm tài sản), tiếp tục có số dư sang kỳ sau. Bút toán khóa sổ chỉ đóng các tài khoản tạm thời như doanh thu, chi phí và cổ tức.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-08",
+                  "number": 8,
+                  "prompt": "Tài khoản nào sau đây không còn số dư sau khóa sổ?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chi phí trả trước"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Doanh thu chưa thực hiện"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Doanh thu"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Khấu hao lũy kế"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Doanh thu là tài khoản tạm thời, được kết chuyển khi khóa sổ nên số dư cuối cùng bằng 0. Chi phí trả trước, doanh thu chưa thực hiện và khấu hao lũy kế là tài khoản thường xuyên.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-09",
+                  "number": 9,
+                  "prompt": "Doanh thu bán hàng thường được ghi nhận khi:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Hàng hóa đã được chuyển giao từ người bán sang người mua"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tiền được nhận từ việc bán chịu"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Các bút toán điều chỉnh được thực hiện"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nhận được một đơn đặt hàng"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Doanh thu bán hàng thường được ghi nhận khi doanh nghiệp đã chuyển quyền kiểm soát hàng hóa và hoàn thành nghĩa vụ giao hàng theo giao dịch, không phụ thuộc đã thu tiền hay chưa. Đơn đặt hàng chưa đủ.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-10",
+                  "number": 10,
+                  "prompt": "Trong hệ thống kê khai thường xuyên, tài khoản Giá vốn hàng bán được sử dụng:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Bất cứ khi nào có bán hàng hóa hoặc hàng bán bị trả lại"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chỉ khi một giao dịch bán hàng hóa thu tiền xảy ra"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chỉ khi bán hàng hóa chưa thu tiền khách hàng xảy ra"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chỉ khi bán hàng hóa xảy ra"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Trong kê khai thường xuyên, lúc bán hàng ghi Có Hàng tồn kho/Nợ Giá vốn; khi khách trả lại hàng đủ điều kiện nhập kho thì ghi ngược để giảm Giá vốn. Do đó tài khoản được dùng cả khi bán lẫn trả lại.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-11",
+                  "number": 11,
+                  "prompt": "Khi lập báo cáo tài chính cho một công ty, lợi nhuận thuần từ báo cáo kết quả hoạt động được đem sang và có trong báo cáo nào?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Báo cáo tình hình tài chính và báo cáo lưu chuyển tiền tệ"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Báo cáo tình hình tài chính"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Không có trong các báo cáo lợi nhuận giữ lại và báo cáo tình hình tài chính"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Báo cáo lợi nhuận giữ lại"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Lợi nhuận thuần được đưa vào báo cáo lợi nhuận giữ lại: Lợi nhuận giữ lại cuối kỳ = đầu kỳ + lợi nhuận thuần − cổ tức. Số cuối kỳ sau đó chuyển sang vốn chủ trên báo cáo tình hình tài chính.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-12",
+                  "number": 12,
+                  "prompt": "Khoản mục nào là một giả định trong báo cáo tài chính?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Dễ hiểu"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Kịp thời"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Hoạt động liên tục"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Có thể so sánh"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Hoạt động liên tục là giả định kế toán rằng doanh nghiệp tiếp tục hoạt động trong tương lai có thể dự đoán được. Dễ hiểu, kịp thời, có thể so sánh là đặc tính chất lượng của thông tin.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-13",
+                  "number": 13,
+                  "prompt": "Loại tài khoản nào xuất hiện trên bảng cân đối thử sau điều chỉnh?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chỉ các tài khoản trên Báo cáo tình hình tài chính"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Cả tài khoản thường xuyên và tài khoản tạm thời"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài khoản tạm thời"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài khoản thường xuyên"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Bảng cân đối thử sau điều chỉnh được lập trước khóa sổ, vì thế vẫn có cả tài khoản thường xuyên (tài sản, nợ, vốn) và tạm thời (doanh thu, chi phí).",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-14",
+                  "number": 14,
+                  "prompt": "Báo cáo kết quả hoạt động của công ty A trong tháng 7 cho thấy lợi nhuận thuần $4,000 dựa trên số liệu: Doanh thu dịch vụ $8,700, chi phí tiền lương $2,500, chi phí vật tư $1,700 và chi phí tiện ích $500. Khi xem xét báo cáo kết quả hoạt động thì phát hiện bảo hiểm hết hạn trong tháng 7 là $700 đã bị bỏ qua. Sau khi điều chỉnh phát hiện trên thì lợi nhuận thuần trong tháng 7 của công ty là bao nhiêu?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$5,400"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$4,700"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$4,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$3,300"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Lợi nhuận ban đầu 4.000 chưa tính 700 chi phí bảo hiểm đã hết hạn. Ghi bổ sung chi phí làm giảm lợi nhuận: 4.000 − 700 = 3.300.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-15",
+                  "number": 15,
+                  "prompt": "Khi hàng hóa được trả lại liên quan đến việc bán hàng thu tiền trước đó:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Không nên sử dụng tài khoản hàng bán bị trả lại"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài khoản tiền sẽ được ghi có"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài khoản hàng bán bị trả lại sẽ được ghi có"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài khoản phải thu sẽ được ghi có"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Hàng bán thu tiền ngay bị trả lại và người bán hoàn lại tiền thì tiền mặt giảm: Có Tiền; đồng thời ghi Nợ Hàng bán bị trả lại (hoặc tài khoản giảm trừ doanh thu).",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-16",
+                  "number": 16,
+                  "prompt": "Trong một hệ thống kê khai thường xuyên, người mua trả lại hàng hóa bị lỗi được ghi lại bằng cách ghi có:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Mua hàng"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Hàng mua trả lại"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giảm giá hàng mua"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Hàng hóa tồn kho"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Trong kê khai thường xuyên, người mua trả lại hàng đã mua: ghi Có Hàng hóa tồn kho để giảm tồn kho và Nợ Phải trả người bán (hoặc Tiền). Tài khoản “Hàng mua trả lại” riêng thường dùng kiểm kê định kỳ.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-17",
+                  "number": 17,
+                  "prompt": "Nếu không thực hiện bút toán điều chỉnh cho doanh thu dồn tích:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Chi phí sẽ được xác định thấp hơn"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Vốn chủ sở hữu sẽ được đánh giá thấp"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài sản sẽ được xác định cao hơn"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Doanh thu sẽ được xác định cao hơn"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Doanh thu đã phát sinh nhưng chưa ghi nhận làm thiếu bút toán Nợ Phải thu/Có Doanh thu. Vì vậy tài sản, doanh thu, lợi nhuận và vốn chủ sở hữu đều bị ghi thấp.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-18",
+                  "number": 18,
+                  "prompt": "Sue Smiley đã thực hiện dịch vụ CPA cho một khách hàng trị giá $500 nhưng chưa lập hóa đơn cho khách hàng vào cuối kỳ kế toán. Sue phải thực hiện bút toán điều chỉnh nào?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Tài khoản phải thu / Có Doanh thu chưa thực hiện"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Tiền / Có Doanh thu chưa thực hiện"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Tài khoản phải thu / Có Doanh thu dịch vụ"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Doanh thu chưa thực hiện / Có Doanh thu dịch vụ"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Dịch vụ trị giá 500 đã hoàn thành nhưng chưa lập hóa đơn/thu tiền. Theo dồn tích, ghi Nợ Phải thu khách hàng 500, Có Doanh thu dịch vụ 500.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-19",
+                  "number": 19,
+                  "prompt": "Sau đây là thông tin được chọn từ J Corporation cho năm tài chính kết thúc vào ngày 31 tháng 10 năm 2018: Nhận tiền từ khách hàng $300.000. Doanh thu thực hiện $350.000. Tiền chi trả $170.000. Tiền trả cho máy tính vào ngày 1 tháng 11 năm 2007, sẽ được sử dụng trong 3 năm (khấu hao hằng năm là $16.000): $48.000. Chi phí phát sinh, không bao gồm khấu hao $200.000. Vay ngắn hạn, một phần trong số đó đã được sử dụng để thanh toán $100.000 máy tính. Dựa trên cơ sở kế toán dồn tích, lợi nhuận thuần của J Corporation là bao nhiêu trong năm kết thúc ngày 31 tháng 10 năm 2018?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$114.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$134.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$82.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$150.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Theo ý định của đề, lợi nhuận dồn tích = 350.000 doanh thu đã thực hiện − 200.000 chi phí phát sinh − 16.000 khấu hao = 134.000. Khoản vay không phải doanh thu; tiền thu/chi khác thời điểm ghi nhận. Lưu ý: đề ghi mua máy tính năm 2007 nhưng hỏi năm 2018 và khấu hao 3 năm; nếu đúng là 2007 thì máy đã khấu hao hết trước 2018. Câu có lỗi mốc năm, cần xác minh với giảng viên.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "ambiguous",
+                  "note": "Dữ kiện năm mua tài sản có thể sai: đề ghi 2007 nhưng năm tính là 2018; đáp án dự kiến dựa trên khấu hao trong kỳ."
+                },
+                {
+                  "id": "nlkt-123-2-20",
+                  "number": 20,
+                  "prompt": "Điều chỉnh đối với doanh thu chưa thực hiện:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Làm tăng doanh thu và tăng chi phí."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Làm giảm tài sản và giảm doanh thu."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Làm tăng tài sản và tăng doanh thu."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Làm giảm nợ phải trả và tăng doanh thu."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Doanh thu chưa thực hiện là một khoản nợ phải trả vì đã nhận tiền nhưng chưa hoàn thành nghĩa vụ. Khi thực hiện dịch vụ, ghi Nợ Doanh thu chưa thực hiện/Có Doanh thu: nợ giảm, doanh thu tăng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-21",
+                  "number": 21,
+                  "prompt": "Trong năm 2018, công ty A đã tạo ra doanh thu 60.000 đô la. Các chi phí của công ty như sau: Giá vốn hàng bán là 30.000 đô la, chi phí hoạt động là 12.000 đô la và lỗ khi bán thiết bị 2.000 đô la. Lợi nhuận gộp của công ty là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "$18,000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "$30,000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "$16,000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "$60,000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "Lợi nhuận gộp = doanh thu − giá vốn = 60.000 − 30.000 = 30.000. Chi phí hoạt động và lỗ thanh lý thiết bị ảnh hưởng lợi nhuận thuần, không ảnh hưởng lợi nhuận gộp.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-22",
+                  "number": 22,
+                  "prompt": "Phần chi phí hoạt động trong báo cáo kết quả hoạt động của một nhà bán buôn sẽ không bao gồm:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá vốn hàng bán"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí tiện ích"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chi phí bảo hiểm"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chi phí vận chuyển"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Giá vốn hàng bán trình bày riêng, nằm trước lợi nhuận gộp, không thuộc nhóm chi phí hoạt động. Bảo hiểm, tiện ích và vận chuyển bán hàng thường là chi phí hoạt động.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-23",
+                  "number": 23,
+                  "prompt": "Nhân viên của một xưởng sản xuất đồ nội thất làm thêm giờ để hoàn thành đơn hàng được bán vào ngày 28 tháng 2. Vào đầu tháng 3, công ty gửi một thông báo nợ cho nhân viên và thanh toán được nhận vào giữa tháng 3. Tiền lương làm thêm giờ nên được ghi nhận vào chi phí trong:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Không phải tháng hai, cũng không phải tháng ba mà tùy thuộc vào thời điểm thanh toán"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Thời kỳ mà người lao động nhận được séc của họ"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tháng 3"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tháng 2"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Theo nguyên tắc phù hợp và kế toán dồn tích, chi phí làm thêm gắn với đơn hàng đã hoàn thành/bán tháng 2 được ghi nhận cho tháng 2, không đợi đến khi chi trả tháng 3.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-24",
+                  "number": 24,
+                  "prompt": "Bảng cân đối thử chưa điều chỉnh:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Có thể có các tài khoản thường xuyên và tạm thời"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chỉ có những tài khoản thường xuyên"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chỉ có những tài khoản tạm thời"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Thể hiện cân bằng khi doanh thu - chi phí = lợi nhuận"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Bảng cân đối thử chưa điều chỉnh được lập trước các bút toán điều chỉnh và khóa sổ nên có thể bao gồm cả tài khoản thường xuyên lẫn tạm thời. Cân đối Nợ = Có không đồng nghĩa với doanh thu − chi phí = lợi nhuận.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-25",
+                  "number": 25,
+                  "prompt": "Hàng mua đang đi đường:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Thuộc hàng tồn kho"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Không thuộc hàng tồn kho"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Chưa nhận bàn giao nên không thuộc hàng tồn kho"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Còn thiếu chứng từ nên không thuộc hàng tồn kho"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Hàng mua đang đi đường được tính là tồn kho của bên mua nếu quyền sở hữu/rủi ro đã chuyển (ví dụ FOB điểm gửi). Nếu FOB điểm đến và chưa bàn giao thì vẫn là tồn kho bên bán. Đề thiếu điều kiện giao hàng; phương án chọn theo ý đề không phải luôn đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "ambiguous",
+                  "note": "Thiếu điều kiện chuyển giao quyền sở hữu trong vận chuyển; cần xác nhận điều khoản giao hàng."
+                },
+                {
+                  "id": "nlkt-123-2-26",
+                  "number": 26,
+                  "prompt": "Bước cuối cùng trong quy trình ghi chép là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lập bảng cân đối thử"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Phân tích giao dịch"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Ghi bút toán cho giao dịch vào nhật ký"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Chuyển sổ từ nhật ký vào tài khoản sổ cái"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Trong chu trình ghi chép: phân tích giao dịch → ghi nhật ký → chuyển (đăng) từ nhật ký sang sổ cái. Sau đó mới dùng sổ cái để lập bảng cân đối thử.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-27",
+                  "number": 27,
+                  "prompt": "Chuyển sổ diễn ra trong quy trình nào?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nhật ký -> Sổ tài khoản -> Phân tích"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nhật ký -> Phân tích -> Sổ tài khoản"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Phân tích -> Nhật ký -> Sổ tài khoản"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Sổ tài khoản -> Phân tích -> Nhật ký"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Trình tự hợp lý là phân tích giao dịch → ghi nhận vào Nhật ký → chuyển sổ vào các tài khoản Sổ cái. “Chuyển sổ” là bước đi từ nhật ký sang sổ cái.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-28",
+                  "number": 28,
+                  "prompt": "Phương pháp nhập trước xuất trước - FIFO:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giả định rằng lô hàng nào được mua sau cùng thì được xuất bán trước"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Giả định rằng lô hàng nào được mua đầu tiên thì được xuất bán sau cùng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giả định rằng lô hàng nào được mua đầu tiên thì được xuất bán trước hết"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giả định rằng lô hàng nào được mua đầu tiên thì còn nằm trong tồn kho cuối kỳ"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "FIFO giả định hàng nhập trước được xuất trước. Khi giá tăng, tồn kho cuối kỳ thường gồm các lô nhập gần đây có đơn giá mới hơn.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-29",
+                  "number": 29,
+                  "prompt": "Công ty áp dụng hệ thống kiểm kê định kỳ và phương pháp FIFO. Đầu kỳ tồn kho 10 cái, đơn giá 100; trong kỳ nhập kho 50 cái, đơn giá 110; cuối kỳ kiểm kê còn 20 cái tồn kho. Tính giá trị hàng xuất trong kỳ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "4.500"
+                    },
+                    {
+                      "id": "B",
+                      "text": "3.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "6.280"
+                    },
+                    {
+                      "id": "D",
+                      "text": "4.300"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Tổng hàng có thể bán = 10×100 + 50×110 = 6.500. FIFO: 20 hàng tồn cuối thuộc lô 110 nên tồn cuối 2.200. Giá vốn hàng xuất = 6.500 − 2.200 = 4.300.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-30",
+                  "number": 30,
+                  "prompt": "Trả $300 tiền thuê nhà cho tháng 3, ghi bút toán:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ Chi phí thuê 300 / Có Phải trả người bán 300"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ Chi phí trả trước 300 / Có Tiền 300"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ Tiền thuê phải trả / Có Doanh thu cho thuê"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ Chi phí thuê 300 / Có Tiền 300"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Tiền thuê thuộc tháng 3 và được trả cho đúng kỳ sử dụng nên ghi Nợ Chi phí thuê 300/Có Tiền 300. Chi phí trả trước chỉ phù hợp khi trả cho kỳ tương lai.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-31",
+                  "number": 31,
+                  "prompt": "Tài khoản Nợ phải trả (Liability accounts):",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tiền đã ứng trước cho người bán."
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nợ phải trả là quyền lợi của doanh nghiệp đối với chủ nợ, nghĩa là chủ nợ có nghĩa vụ chuyển giao tài sản hoặc cung cấp sản phẩm hoặc dịch vụ cho doanh nghiệp."
+                    },
+                    {
+                      "id": "C",
+                      "text": "Nợ phải trả là lời hứa miệng hoặc ngụ ý phải thanh toán sau, thường phát sinh từ việc mua hàng."
+                    },
+                    {
+                      "id": "D",
+                      "text": "Nợ phải trả là nghĩa vụ phải thực hiện cho chủ nợ đối với tài sản, có nghĩa là doanh nghiệp có nghĩa vụ chuyển giao tài sản hoặc cung cấp sản phẩm hoặc dịch vụ cho các chủ nợ."
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Nợ phải trả là nghĩa vụ hiện tại của doanh nghiệp đối với bên khác; khi thanh toán, doanh nghiệp phải chuyển giao tài sản hoặc cung cấp hàng hóa/dịch vụ. Ứng trước cho người bán thường là tài sản.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-32",
+                  "number": 32,
+                  "prompt": "Tồn kho đầu kỳ + Nhập trong kỳ - Tồn kho cuối kỳ = Giá vốn hàng bán. Do vậy, tồn kho cuối kỳ bị ghi thấp hơn 3.000 thì sẽ làm cho:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Lợi nhuận gộp bị ghi cao hơn 3.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí hoạt động bị ghi thấp hơn 3.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lợi nhuận thuần bị ghi cao hơn 3.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giá vốn hàng bán trong kỳ bị ghi cao hơn 3.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Nếu tồn kho cuối kỳ ghi THẤP 3.000, theo công thức Giá vốn = tồn đầu + nhập − tồn cuối, giá vốn bị ghi CAO 3.000; vì vậy lợi nhuận bị ghi THẤP 3.000. Trong Đề 01, A và D đều đúng theo logic kế toán, nên đây là câu bị trùng đáp án đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-33",
+                  "number": 33,
+                  "prompt": "Tồn kho đầu kỳ + Nhập trong kỳ - Tồn kho cuối kỳ = Giá vốn hàng bán. Do vậy, tồn kho cuối kỳ bị ghi cao hơn 3.000 thì sẽ làm cho:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Giá vốn hàng bán trong kỳ bị ghi cao hơn 3.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Chi phí hoạt động bị ghi thấp hơn 3.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Lợi nhuận bị ghi thấp hơn 3.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Lợi nhuận thuần bị ghi cao hơn 3.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Nếu tồn kho cuối kỳ ghi CAO 3.000, giá vốn sẽ ghi THẤP 3.000, khiến lợi nhuận gộp và lợi nhuận thuần ghi CAO 3.000 (giả sử các yếu tố khác giữ nguyên).",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-34",
+                  "number": 34,
+                  "prompt": "Báo cáo kết quả hoạt động (Income Statement):",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Là một báo cáo về tình hình doanh thu, thu nhập và chi phí phát sinh trong một kỳ kế toán"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Là một báo cáo về tình hình doanh thu, thu nhập và chi phí tại một thời điểm nhất định"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Các tài khoản trên báo cáo này là các tài khoản thường xuyên"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Báo cáo kết quả hoạt động thể hiện tính cân bằng của phương trình kế toán"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Báo cáo kết quả hoạt động phản ánh doanh thu, thu nhập và chi phí phát sinh trong MỘT KỲ kế toán. Báo cáo tình hình tài chính mới phản ánh trạng thái tại một thời điểm.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-35",
+                  "number": 35,
+                  "prompt": "Giao dịch “Trong tháng công ty có phát sinh chi phí quảng cáo nhưng chưa trả tiền” ảnh hưởng như thế nào đến phương trình kế toán?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nợ phải trả tăng, vốn chủ sở hữu giảm"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Tài sản tăng, vốn chủ sở hữu tăng"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tài sản tăng, nợ phải trả tăng"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Tài sản giảm, vốn chủ sở hữu giảm"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Chi phí quảng cáo phát sinh nhưng chưa trả làm tăng Phải trả (nợ phải trả). Chi phí làm giảm lợi nhuận, nên làm giảm vốn chủ sở hữu. Tài sản chưa đổi.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-36",
+                  "number": 36,
+                  "prompt": "Lô hàng A có giá gốc 100, cuối kỳ giá bán dự kiến là 80, chi phí vận chuyển và phí khác cho việc bán là 5. Giá trị thuần có thể thực hiện là:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "80"
+                    },
+                    {
+                      "id": "B",
+                      "text": "105"
+                    },
+                    {
+                      "id": "C",
+                      "text": "15"
+                    },
+                    {
+                      "id": "D",
+                      "text": "75"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Giá trị thuần có thể thực hiện = giá bán ước tính − chi phí cần để bán = 80 − 5 = 75. Giá gốc 100 là dữ kiện để so sánh khi đánh giá hàng tồn kho, không dùng tính NRV.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-37",
+                  "number": 37,
+                  "prompt": "Nếu trong kỳ tổng nợ phải trả tăng thêm $30.000 và vốn chủ sở hữu tăng thêm $10.000, thì tổng tài sản sẽ tăng hay giảm và số tiền tăng, giảm là bao nhiêu?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Tăng $40.000"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Giảm $20.000"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Tăng $20.000"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giảm $40.000"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "A"
+                  ],
+                  "sourceAnswers": [
+                    "A"
+                  ],
+                  "explanation": "Phương trình Tài sản = Nợ phải trả + Vốn chủ sở hữu. Biến động tài sản = +30.000 + 10.000 = +40.000.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-38",
+                  "number": 38,
+                  "prompt": "Phát biểu sau đây: “Các công ty chỉ bao gồm trong ghi chép kế toán các dữ liệu giao dịch có thể được thể hiện bằng tiền” liên quan đến nguyên tắc hay giả định kế toán nào sau đây?",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Nguyên tắc ghi nhận doanh thu"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Nguyên tắc giá gốc"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Giả định đơn vị kinh tế"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Giả định đơn vị tiền tệ"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "D"
+                  ],
+                  "sourceAnswers": [
+                    "D"
+                  ],
+                  "explanation": "Giả định đơn vị tiền tệ yêu cầu chỉ các giao dịch/sự kiện đo lường được bằng tiền mới được ghi nhận trong sổ sách kế toán.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                },
+                {
+                  "id": "nlkt-123-2-39",
+                  "number": 39,
+                  "prompt": "Công ty áp dụng hệ thống kê khai thường xuyên và phương pháp tính giá xuất kho FIFO. Đầu kỳ tồn kho 10 cái, đơn giá 100; trong kỳ nhập kho 50 cái, đơn giá 110; xuất kho 40 cái, tồn kho 20 cái. Viết cách tính tồn kho cuối kỳ:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "[(10 × 100) + (50 × 110)] - [(10 × 100) + (30 × 110)] = 2.200"
+                    },
+                    {
+                      "id": "B",
+                      "text": "20 × 110 = 2.200"
+                    },
+                    {
+                      "id": "C",
+                      "text": "50 × 110 - 30 × 110 = 2.200"
+                    },
+                    {
+                      "id": "D",
+                      "text": "[(10 × 100) + (40 × 110)] - [(10 × 100) + (30 × 110)] = 1.100"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "B"
+                  ],
+                  "sourceAnswers": [
+                    "B"
+                  ],
+                  "explanation": "FIFO xuất trước 10 đơn vị giá 100 và 30 đơn vị giá 110, nên tồn kho cuối 20 đơn vị giá 110 = 2.200. Các cách A, B, C đều tính ra 2.200 với dữ kiện này; câu hỏi yêu cầu một đáp án nhưng lại có ba phép tính tương đương đúng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified",
+                  "note": "Đề có nhiều đáp án cùng đúng (A/B/C); mặc định hiển thị B là phép tính ngắn nhất.",
+                  "acceptedAnswers": [
+                    "A",
+                    "B",
+                    "C"
+                  ]
+                },
+                {
+                  "id": "nlkt-123-2-40",
+                  "number": 40,
+                  "prompt": "Quy trình kế toán được sắp xếp thứ tự đúng như sau:",
+                  "options": [
+                    {
+                      "id": "A",
+                      "text": "Ghi chép, Xác định, Cung cấp thông tin"
+                    },
+                    {
+                      "id": "B",
+                      "text": "Cung cấp thông tin, Ghi chép, Xác định"
+                    },
+                    {
+                      "id": "C",
+                      "text": "Xác định, Ghi chép, Cung cấp thông tin"
+                    },
+                    {
+                      "id": "D",
+                      "text": "Xác định, Cung cấp thông tin, Ghi chép"
+                    }
+                  ],
+                  "correctAnswers": [
+                    "C"
+                  ],
+                  "sourceAnswers": [
+                    "C"
+                  ],
+                  "explanation": "Quy trình kế toán khái quát gồm xác định giao dịch/sự kiện có liên quan → ghi chép → tổng hợp và cung cấp thông tin cho người dùng.",
+                  "tags": [
+                    "Ôn kết môn",
+                    "123 kết môn",
+                    "Đề 02"
+                  ],
+                  "status": "verified"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

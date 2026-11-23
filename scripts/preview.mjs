@@ -1,0 +1,10 @@
+import http from 'node:http';
+import {readFileSync,existsSync,mkdirSync,statSync} from 'node:fs';
+import path from 'node:path';
+import {localDatabase} from './local-d1.mjs';
+import worker from '../dist/server/index.js';
+const port=Number(process.env.PORT??5179),root=path.resolve('dist/client');mkdirSync('.sites-runtime',{recursive:true});
+const env={DB:localDatabase('.sites-runtime/preview.sqlite'),ADMIN_SETUP_TOKEN:process.env.ADMIN_SETUP_TOKEN,ASSETS:{async fetch(request){let pathname=decodeURIComponent(new URL(request.url).pathname);if(pathname.endsWith('/'))pathname+='index.html';const file=path.resolve(root,'.'+pathname);if(!file.startsWith(root+path.sep)||!existsSync(file)||!statSync(file).isFile())return new Response('Not found',{status:404});const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webmanifest':'application/manifest+json','.pdf':'application/pdf'};return new Response(readFileSync(file),{headers:{'Content-Type':types[path.extname(file)]??'application/octet-stream'}})}}};
+const server=http.createServer(async(req,res)=>{try{const url=`http://127.0.0.1:${port}${req.url}`,chunks=[];for await(const chunk of req)chunks.push(chunk);const request=new Request(url,{method:req.method,headers:req.headers,...(chunks.length?{body:Buffer.concat(chunks)}:{})});const result=await worker.fetch(request,env);res.writeHead(result.status,Object.fromEntries(result.headers));res.end(Buffer.from(await result.arrayBuffer()))}catch{res.writeHead(500);res.end('Local preview error')}});
+server.listen(port,'127.0.0.1',()=>console.log(`Loopi preview: http://127.0.0.1:${port}`));
+for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>server.close(()=>{env.DB.sqlite.close();process.exit(0)}));

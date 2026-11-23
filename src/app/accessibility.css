@@ -1,0 +1,7 @@
+.muted,.stat-label,.set-meta,.date-pill,.week-day,.topbar-title{color:#65735f}
+.nav-label{color:#6f7e65}.filter-tab{color:#66745c}.side-link{color:#61715c}
+.mobile-nav button{color:#68765d}.insight{color:#63705a}.insight strong{color:#516844}
+.day-dot{color:#637057}.section-action{color:#526c4b}.breadcrumbs{color:#65765d}
+.dashboard-rail{min-width:0}.rail-card{min-width:0}
+.feedback:focus{outline:2px solid #88aa6e;outline-offset:4px}
+@media(max-width:420px){.dashboard-rail{grid-template-columns:minmax(0,1fr)}.dashboard-rail .rail-card{padding:20px}.week-row{max-width:230px;margin:0 auto}.day-dot{width:25px;height:28px}.week-day{font-size:calc(10px * var(--reading-scale,1))}.hero-art{width:120px;height:140px;right:-18px;bottom:2px;opacity:.75}.hero p{max-width:185px}}
