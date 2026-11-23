@@ -1,10 +1,10 @@
 /* Browser-local offline support. No answers, backups or account requests enter a cache. */
-const VERSION = "nhip-hoc-v5-20261123-accounts";
+const VERSION = "loopi-v6-20261123-dashboard";
 const PAGE_CACHE = `${VERSION}-pages`;
 const ASSET_CACHE = `${VERSION}-assets`;
 const DATA_CACHE = `${VERSION}-catalog`;
 const CURRENT_CACHES = [PAGE_CACHE, ASSET_CACHE, DATA_CACHE];
-const CORE = ["/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png", "/data/catalog.json", "/data/knowledge.json"];
+const CORE = ["/", "/manifest.webmanifest", "/icon.svg", "/brand/loopi-original.svg", "/brand/loopi-black.svg", "/brand/loopi-white.svg", "/icon-192.png", "/icon-512.png", "/data/catalog.json", "/data/knowledge.json"];
 
 async function trimCache(name, limit) {
   const cache = await caches.open(name);

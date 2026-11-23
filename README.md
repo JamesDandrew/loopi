@@ -60,3 +60,12 @@ Các lần sửa tiếp theo dùng Sites source workflow, giữ nguyên project_
 39 kiểm thử đạt; TypeScript đạt; build Next.js 16.4.6 + Worker đạt. Đã kiểm tra tạo tài khoản mẫu, trạng thái đồng bộ, hai bộ đề 123 và bố cục tài khoản ở độ rộng điện thoại 390 px trong trình duyệt cục bộ.
 SQLite xem thử và D1 production là hai cơ sở dữ liệu riêng. Kết quả phát hành và kiểm tra production được lưu trong báo cáo đầu ra của cuộc trò chuyện.
 Các tài liệu cũ trong docs/ mô tả phiên bản trước; README này mô tả thay đổi hiện tại.
+
+## Giao diện đã duyệt — 23/11/2026
+
+- Áp dụng storyboard gọn: sidebar đen, nền sáng, viền mảnh, bo góc 16px; dùng hệ chữ sans hiện có.
+- Màu nhấn #9CDE71; #FE5C64 cho trả lời sai và cảnh báo.
+- Tổng quan dùng tiến độ thật và biểu đồ cột 7 ngày. Thư viện là danh sách có tìm kiếm, luyện tập và thi thử.
+- Tài khoản & đồng bộ có trang riêng; đường dẫn ?setup=1 mở đúng luồng thiết lập quản trị cũ.
+- Logo gốc được giữ nguyên trong public/brand/loopi-original.svg. Hai bản monochrome dùng cùng ảnh và vùng cắt, chỉ chuyển màu nét bằng bộ lọc SVG; không vẽ lại hình logo. Bản trắng dùng trên sidebar, bản gốc dùng trên đầu trang điện thoại.
+- Giữ nguyên dữ liệu đề, kho kiến thức, API, phiên đăng nhập và cấu trúc lưu tiến độ.
