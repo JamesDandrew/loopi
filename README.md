@@ -69,3 +69,7 @@ Các tài liệu cũ trong docs/ mô tả phiên bản trước; README này mô
 - Tài khoản & đồng bộ có trang riêng; đường dẫn ?setup=1 mở đúng luồng thiết lập quản trị cũ.
 - Logo gốc được giữ nguyên trong public/brand/loopi-original.svg. Hai bản monochrome dùng cùng ảnh và vùng cắt, chỉ chuyển màu nét bằng bộ lọc SVG; không vẽ lại hình logo. Bản trắng dùng trên sidebar, bản gốc dùng trên đầu trang điện thoại.
 - Giữ nguyên dữ liệu đề, kho kiến thức, API, phiên đăng nhập và cấu trúc lưu tiến độ.
+
+## Khôi phục đầy đủ nội dung — 27/11/2026
+
+Khôi phục toàn bộ các màn hình và nội dung trang chủ từ phiên bản trước khi đổi giao diện, gồm KnowledgeHub cho cả đọc kiến thức và luyện theo chương. Đã đối chiếu dữ liệu gốc: 2 môn, 48 bộ đề/lượt kiến thức, 1.339 câu hỏi; 20 chương kiến thức và 147 đề mục. Tài khoản/đồng bộ ở trang Dữ liệu & sao lưu như bản gốc. Mã nguồn công khai tải tại /downloads/loopi-source.zip; đọc HUONG-DAN-CLAUDE-CODE.md để sử dụng.

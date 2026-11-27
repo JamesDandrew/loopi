@@ -1,5 +1,5 @@
 /* Browser-local offline support. No answers, backups or account requests enter a cache. */
-const VERSION = "loopi-v6-20261123-dashboard";
+const VERSION = "loopi-v7-20261123-complete-content";
 const PAGE_CACHE = `${VERSION}-pages`;
 const ASSET_CACHE = `${VERSION}-assets`;
 const DATA_CACHE = `${VERSION}-catalog`;
